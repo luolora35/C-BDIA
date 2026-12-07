@@ -1,0 +1,13 @@
+{
+  "dataset_url": "https://data.vision.ee.ethz.ch/csergi/share/davis/DAVIS-2017-trainval-480p.zip",
+  "dataset_archive_sha256": "e3d0b5b77c3d031b000a19e0e25e3e2cac65d183755601bc2cf066df1a2aa492",
+  "retrieved": "2026-12-06",
+  "sampling": "8 consecutive original frames, start=floor((N-8)/2)",
+  "crop": "fixed square crop per sequence, centered on union of nonzero DAVIS foreground masks over selected 8 frames, clipped to image bounds; masks are used offline only for crop selection, not supplied to the model",
+  "image_processing": "original JPEG bytes preserved; standard FateZero offset_crop then short_size_scale bilinear antialias to 512, center_crop 512",
+  "prompts": "new manually authored prompts, not official FateZero prompts",
+  "source_config_reference": "FateZero + user C-BDIA snapshot aeaa8c7b6fe1c5fd24dd2f3c3099edf28afb83a1; Dec 6 result archive",
+  "input_frames": 480,
+  "independent_source_sequences": 60,
+  "inference_run": false
+}
