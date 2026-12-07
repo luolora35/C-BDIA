@@ -8,6 +8,14 @@ Official implementation of **C-BDIA**, a training-free acceleration framework fo
 
 ---
 
+## DAVIS60 input data and editing configurations
+
+The [DAVIS60 task collection](benchmarks/davis60_8f/README.md) provides 60 distinct source videos with 8 frames each and 60 FateZero-compatible YAML files: 15 style, 15 object, 15 attribute and 15 background tasks. Input frames, prompts, previews, provenance and validation scripts are included. This newly curated set has not yet been evaluated with GPU inference and is not presented as the source of the result tables above. DAVIS images retain their original data terms; see the collection README for attribution.
+
+**Browse:** [480 input frames](benchmarks/davis60_8f/data) · [60 YAML configurations](benchmarks/davis60_8f/config) · [Task list and prompts](benchmarks/davis60_8f/tasks.csv) · [中文运行说明](benchmarks/davis60_8f/README_zh.md)
+
+![DAVIS60 style examples](benchmarks/davis60_8f/preview/style_contact_sheet.jpg)
+
 ## Overview
 
 C-BDIA accelerates diffusion-based video editing by combining feature caching with bidirectional integration correction.
@@ -129,4 +137,5 @@ Please also cite the original FateZero paper:
   year={2023}
 }
 ```
+
 
