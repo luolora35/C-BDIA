@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "unique_videos": 60,
+  "frames": 480,
+  "yaml_files": 60,
+  "categories": {
+    "style": 15,
+    "object": 15,
+    "attribute": 15,
+    "background": 15
+  },
+  "checks": [
+    "all source frame SHA256 hashes",
+    "frame counts and JPEG decode",
+    "square crop bounds",
+    "YAML parse and required fields",
+    "prompt consistency",
+    "replacement word counts",
+    "attention focus words",
+    "original frame order"
+  ],
+  "gpu_inference_tested": false,
+  "tokenizer_validation": "runtime check in run_one.py",
+  "visual_review": "all 60 eight-frame contact strips inspected during preparation"
+}

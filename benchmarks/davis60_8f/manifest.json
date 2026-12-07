@@ -1,0 +1,4322 @@
+[
+  {
+    "task_id": "001_style_boxing-fisheye",
+    "category": "style",
+    "sequence": "boxing-fisheye",
+    "davis_split": "train",
+    "source_prompt": "two boxers sparring in an outdoor boxing ring",
+    "target_prompt": "watercolor painting of two boxers sparring in an outdoor boxing ring",
+    "edit_zh": "水彩风格",
+    "source_focus": "boxers",
+    "target_focus": "watercolor",
+    "config": "config/style/001_style_boxing-fisheye.yaml",
+    "source_total_frames": 87,
+    "start_index": 39,
+    "original_frames": [
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg",
+      "00044.jpg",
+      "00045.jpg",
+      "00046.jpg"
+    ],
+    "offset": {
+      "left": 108,
+      "right": 266,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/boxing-fisheye/00000.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "29dc75f39a89bdd23b191d26a281adfdd78dbab8c143a30a4bc74b5fb7d4dc08"
+      },
+      {
+        "file": "data/boxing-fisheye/00001.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "780b9668931b536eef1309753a91b78fd64c1448f83fb7a76a9546253eb9fd7b"
+      },
+      {
+        "file": "data/boxing-fisheye/00002.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "75cd8f3fcc3a622867d0a8ca813269b7fb06f4c4cb966d27013b468e5a056c08"
+      },
+      {
+        "file": "data/boxing-fisheye/00003.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "ce776e1ab0d68c9b781c69a0678e352388755fec81268ddcb58269bdc4aeda2d"
+      },
+      {
+        "file": "data/boxing-fisheye/00004.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "8f4f0cb9358cccf3073c82bf0b33b0cfa8395fd3b3a8d539fc0662a9533bf97e"
+      },
+      {
+        "file": "data/boxing-fisheye/00005.jpg",
+        "original_frame": "00044.jpg",
+        "sha256": "4b45479df074d8c80354a2d5a4677bde8006d23f56a035ba3101129e117e120f"
+      },
+      {
+        "file": "data/boxing-fisheye/00006.jpg",
+        "original_frame": "00045.jpg",
+        "sha256": "07f046b995ef5f30d504bfff4507b34279479c76168b0cad9c477317a77c1609"
+      },
+      {
+        "file": "data/boxing-fisheye/00007.jpg",
+        "original_frame": "00046.jpg",
+        "sha256": "b0005ef0a328cf15081fda1cedfdee8ed1150d955bce28db55f1d679827a09cb"
+      }
+    ]
+  },
+  {
+    "task_id": "002_style_breakdance-flare",
+    "category": "style",
+    "sequence": "breakdance-flare",
+    "davis_split": "train",
+    "source_prompt": "a man breakdancing on a street beside a stone building",
+    "target_prompt": "oil painting of a man breakdancing on a street beside a stone building",
+    "edit_zh": "油画风格",
+    "source_focus": "man",
+    "target_focus": "oil",
+    "config": "config/style/002_style_breakdance-flare.yaml",
+    "source_total_frames": 71,
+    "start_index": 31,
+    "original_frames": [
+      "00031.jpg",
+      "00032.jpg",
+      "00033.jpg",
+      "00034.jpg",
+      "00035.jpg",
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg"
+    ],
+    "offset": {
+      "left": 184,
+      "right": 190,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/breakdance-flare/00000.jpg",
+        "original_frame": "00031.jpg",
+        "sha256": "6c1c5058bf66f361df96e4ff8bfdacc53452aec64df4ebb3719aeabeded0afc1"
+      },
+      {
+        "file": "data/breakdance-flare/00001.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "5f483b744d96b02366556f37f2c55b368188feac4a779f3fb7b9ccf7ab57a5ae"
+      },
+      {
+        "file": "data/breakdance-flare/00002.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "78e8da72f7707437fe37e3fa341685de21eb806dc500d502d4a35afe5c104ae1"
+      },
+      {
+        "file": "data/breakdance-flare/00003.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "aeeec590a6649192e4344d4093d238c1ebbee6587363cd45cec016105e91682c"
+      },
+      {
+        "file": "data/breakdance-flare/00004.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "b41d63724cfdb3f05098a7b3409575155c851c394ed5fbc744c53a8f788df55c"
+      },
+      {
+        "file": "data/breakdance-flare/00005.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "a5b3337310ecf369fb517276f5f9f0b092b11c133c35abc02436577e235148f7"
+      },
+      {
+        "file": "data/breakdance-flare/00006.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "4ae9ba5a1f83fe2c29cc256978fd4316419e299e87227c56037450393db376f5"
+      },
+      {
+        "file": "data/breakdance-flare/00007.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "88c6f105a88467212d3686b061c72dc82d0a1a901387236f0f4d4664be6ea16f"
+      }
+    ]
+  },
+  {
+    "task_id": "003_style_color-run",
+    "category": "style",
+    "sequence": "color-run",
+    "davis_split": "train",
+    "source_prompt": "people celebrating in a cloud of colored powder",
+    "target_prompt": "cartoon illustration of people celebrating in a cloud of colored powder",
+    "edit_zh": "卡通风格",
+    "source_focus": "people",
+    "target_focus": "cartoon",
+    "config": "config/style/003_style_color-run.yaml",
+    "source_total_frames": 84,
+    "start_index": 38,
+    "original_frames": [
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg",
+      "00044.jpg",
+      "00045.jpg"
+    ],
+    "offset": {
+      "left": 187,
+      "right": 187,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/color-run/00000.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "c008fd5a73869074f30b98e013368abbff8a4887def5dfdb6e998f6194bdc9e5"
+      },
+      {
+        "file": "data/color-run/00001.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "4dafaeb75251fb213afe1b9b3b185b71486fb02a184dc393aa29bf10c269c157"
+      },
+      {
+        "file": "data/color-run/00002.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "809e3df3a89bd05f6f32fde041ea6a6e634948561b49bb50691c20377478db9e"
+      },
+      {
+        "file": "data/color-run/00003.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "a226889c8d07d79bd8c7867f4c9e2e1cf23f2ad344f50a0a014a8bfe24a300b8"
+      },
+      {
+        "file": "data/color-run/00004.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "c27083c81c908c7823f2484806969256a6e0e4482ab2424d0efed96263de2322"
+      },
+      {
+        "file": "data/color-run/00005.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "965d76bb93285500ff80dc2e0a9c11fb82421c95349a4f456008d429c59e1d95"
+      },
+      {
+        "file": "data/color-run/00006.jpg",
+        "original_frame": "00044.jpg",
+        "sha256": "1a0f58b1d00b84c2591fc2ac3842fa5887df105dc1e7ae50fe92831300c3d1d2"
+      },
+      {
+        "file": "data/color-run/00007.jpg",
+        "original_frame": "00045.jpg",
+        "sha256": "a69c8a665c70997e8caf27e1f0361cffb9ba279449594f900600af2ab68f2b68"
+      }
+    ]
+  },
+  {
+    "task_id": "004_style_crossing",
+    "category": "style",
+    "sequence": "crossing",
+    "davis_split": "train",
+    "source_prompt": "people walking across a crosswalk on a city street",
+    "target_prompt": "pencil sketch of people walking across a crosswalk on a city street",
+    "edit_zh": "铅笔素描",
+    "source_focus": "people",
+    "target_focus": "pencil",
+    "config": "config/style/004_style_crossing.yaml",
+    "source_total_frames": 52,
+    "start_index": 22,
+    "original_frames": [
+      "00022.jpg",
+      "00023.jpg",
+      "00024.jpg",
+      "00025.jpg",
+      "00026.jpg",
+      "00027.jpg",
+      "00028.jpg",
+      "00029.jpg"
+    ],
+    "offset": {
+      "left": 0,
+      "right": 374,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/crossing/00000.jpg",
+        "original_frame": "00022.jpg",
+        "sha256": "05308bfae4d90a367f5d79458a0614f96b311d29630612e26b010485d97c7915"
+      },
+      {
+        "file": "data/crossing/00001.jpg",
+        "original_frame": "00023.jpg",
+        "sha256": "cc597e3f0633b63202c5561087f9a26db26a77b86b18b0cf37906bdb9bc82d49"
+      },
+      {
+        "file": "data/crossing/00002.jpg",
+        "original_frame": "00024.jpg",
+        "sha256": "bca86de1361cc8f63dde862e5ae127786141a74d0d5b5b0d3a203eac4cbe176e"
+      },
+      {
+        "file": "data/crossing/00003.jpg",
+        "original_frame": "00025.jpg",
+        "sha256": "585ef69da4361ba3243188a9b07d9a3803b133d8cf4d5706db19fd5b7b3ff6b7"
+      },
+      {
+        "file": "data/crossing/00004.jpg",
+        "original_frame": "00026.jpg",
+        "sha256": "e36845142b8b8641dd9f64c80bb8a7db09e13e01f7162665873cad9c8605cdea"
+      },
+      {
+        "file": "data/crossing/00005.jpg",
+        "original_frame": "00027.jpg",
+        "sha256": "59534a90711e201cf5f30621c8fb117da2e8e852a3d23efffe508ba5654e8ef0"
+      },
+      {
+        "file": "data/crossing/00006.jpg",
+        "original_frame": "00028.jpg",
+        "sha256": "63967716d80d61e73e9158b369f47ae08d8cda256a03fbc1f60921fd534d6768"
+      },
+      {
+        "file": "data/crossing/00007.jpg",
+        "original_frame": "00029.jpg",
+        "sha256": "cd51c5db2a089889d2304ab078c528f6469b407a49de3ce775fc4dd4d1005c68"
+      }
+    ]
+  },
+  {
+    "task_id": "005_style_dance-jump",
+    "category": "style",
+    "sequence": "dance-jump",
+    "davis_split": "train",
+    "source_prompt": "a woman in a pink dress dancing beside a stone fountain",
+    "target_prompt": "watercolor painting of a woman in a pink dress dancing beside a stone fountain",
+    "edit_zh": "水彩风格",
+    "source_focus": "woman",
+    "target_focus": "watercolor",
+    "config": "config/style/005_style_dance-jump.yaml",
+    "source_total_frames": 60,
+    "start_index": 26,
+    "original_frames": [
+      "00026.jpg",
+      "00027.jpg",
+      "00028.jpg",
+      "00029.jpg",
+      "00030.jpg",
+      "00031.jpg",
+      "00032.jpg",
+      "00033.jpg"
+    ],
+    "offset": {
+      "left": 234,
+      "right": 140,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/dance-jump/00000.jpg",
+        "original_frame": "00026.jpg",
+        "sha256": "2db7fc96ca940a07e9df6dd80e4c3ec2270857995f200c2906748511040ae126"
+      },
+      {
+        "file": "data/dance-jump/00001.jpg",
+        "original_frame": "00027.jpg",
+        "sha256": "5128cd729c11043ffd661864c4c30d89d4681bce8e46c93b55892a334162c37b"
+      },
+      {
+        "file": "data/dance-jump/00002.jpg",
+        "original_frame": "00028.jpg",
+        "sha256": "8c512e31eb75875f33aacda265c4feb2765031c58f1ce9ccb74c9916e0656be6"
+      },
+      {
+        "file": "data/dance-jump/00003.jpg",
+        "original_frame": "00029.jpg",
+        "sha256": "8f59f577bd8e079a352fd3b08db74a25d033f1894b25ade9d40e79069c35709b"
+      },
+      {
+        "file": "data/dance-jump/00004.jpg",
+        "original_frame": "00030.jpg",
+        "sha256": "c97ba65d503e09dc8da88d92fde43c4993aa6456e427dab53da27839534d3581"
+      },
+      {
+        "file": "data/dance-jump/00005.jpg",
+        "original_frame": "00031.jpg",
+        "sha256": "0cf34ac3f3a7eb2f6b3f54fe8453955f620cd5db9a29f5e9f29c460520fcaa62"
+      },
+      {
+        "file": "data/dance-jump/00006.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "3ec0d717f59cbc090c1dad7930a6bc9a6a83423207d5eca8b70352729af1364a"
+      },
+      {
+        "file": "data/dance-jump/00007.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "6b5076a0d6c50fae8f20193f9289ad94016ad18a53caf3c8e13fcf8694e394c4"
+      }
+    ]
+  },
+  {
+    "task_id": "006_style_dancing",
+    "category": "style",
+    "sequence": "dancing",
+    "davis_split": "train",
+    "source_prompt": "people dancing in a crowded outdoor gathering",
+    "target_prompt": "oil painting of people dancing in a crowded outdoor gathering",
+    "edit_zh": "油画风格",
+    "source_focus": "people",
+    "target_focus": "oil",
+    "config": "config/style/006_style_dancing.yaml",
+    "source_total_frames": 62,
+    "start_index": 27,
+    "original_frames": [
+      "00027.jpg",
+      "00028.jpg",
+      "00029.jpg",
+      "00030.jpg",
+      "00031.jpg",
+      "00032.jpg",
+      "00033.jpg",
+      "00034.jpg"
+    ],
+    "offset": {
+      "left": 364,
+      "right": 10,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/dancing/00000.jpg",
+        "original_frame": "00027.jpg",
+        "sha256": "65ee49cf8498c75a21b285103ff72d3cf832b0c1b4dd0c231b0a316a852c2fac"
+      },
+      {
+        "file": "data/dancing/00001.jpg",
+        "original_frame": "00028.jpg",
+        "sha256": "dde5fc82760db342a3f9178cc29ebe0b39afa8fe8f6e1cba538c51eaf96aea9a"
+      },
+      {
+        "file": "data/dancing/00002.jpg",
+        "original_frame": "00029.jpg",
+        "sha256": "50f44dc182e2261f95b3c60148c2d108bb547dbd4720ee1eb982502a43b1f5ff"
+      },
+      {
+        "file": "data/dancing/00003.jpg",
+        "original_frame": "00030.jpg",
+        "sha256": "3e91d838ad0beeb7c9b00001f1b2d9836abfd14de94264c1b37d6bf4dbb041ee"
+      },
+      {
+        "file": "data/dancing/00004.jpg",
+        "original_frame": "00031.jpg",
+        "sha256": "80b4cbe683cc8822528d1c14f19790d8767797391dffa5661c8f2c083e71295a"
+      },
+      {
+        "file": "data/dancing/00005.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "e83b4b0514443f35a75dd43e6faf206fe5432b5ff992176b50e7c9d788334cbc"
+      },
+      {
+        "file": "data/dancing/00006.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "b34c404faf4e946516475a88c71ffd30e9a10fa81a266eaac558dba60884c11a"
+      },
+      {
+        "file": "data/dancing/00007.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "457e0fbb160cca8564a586cb454221e778e31e16a327da418b561f6b7df96cb4"
+      }
+    ]
+  },
+  {
+    "task_id": "007_style_disc-jockey",
+    "category": "style",
+    "sequence": "disc-jockey",
+    "davis_split": "train",
+    "source_prompt": "a disc jockey performing indoors under warm lights",
+    "target_prompt": "cartoon illustration of a disc jockey performing indoors under warm lights",
+    "edit_zh": "卡通风格",
+    "source_focus": "jockey",
+    "target_focus": "cartoon",
+    "config": "config/style/007_style_disc-jockey.yaml",
+    "source_total_frames": 76,
+    "start_index": 34,
+    "original_frames": [
+      "00034.jpg",
+      "00035.jpg",
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg"
+    ],
+    "offset": {
+      "left": 420,
+      "right": 238,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/disc-jockey/00000.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "7cb60df761e7d13266ca4588211698e68d4fba89bec4e8483683604578f04547"
+      },
+      {
+        "file": "data/disc-jockey/00001.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "2d0ddaea112ea41463f7eaea0e85eaca17676028e43347f065d460af78c93a57"
+      },
+      {
+        "file": "data/disc-jockey/00002.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "5e88c85c1fd23869067f098ae63a599e8a65788a3230ead6e6e1f2a135138027"
+      },
+      {
+        "file": "data/disc-jockey/00003.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "e4a358268ed5858993ee677f78b9886a07f494195f4fc54e283cd9a0818dfe9f"
+      },
+      {
+        "file": "data/disc-jockey/00004.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "dfa53c5303e0eb135a585c68970ac79dd6087f41c40cf3207477f7427c003271"
+      },
+      {
+        "file": "data/disc-jockey/00005.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "8cb749197a41ba61ca07a8bc34ee4d6a5306bb088e4a94f36f8aa0206b14a3ca"
+      },
+      {
+        "file": "data/disc-jockey/00006.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "96d6b10e89b5ccb604ed9061cc23e719b835393cdd3ad9b31422fe46395bec27"
+      },
+      {
+        "file": "data/disc-jockey/00007.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "9822375c101cf03370348080065d490ffd07c902d69adc6ecf83a07d0075d238"
+      }
+    ]
+  },
+  {
+    "task_id": "008_style_hockey",
+    "category": "style",
+    "sequence": "hockey",
+    "davis_split": "train",
+    "source_prompt": "a person playing hockey on an outdoor court",
+    "target_prompt": "pencil sketch of a person playing hockey on an outdoor court",
+    "edit_zh": "铅笔素描",
+    "source_focus": "person",
+    "target_focus": "pencil",
+    "config": "config/style/008_style_hockey.yaml",
+    "source_total_frames": 75,
+    "start_index": 33,
+    "original_frames": [
+      "00033.jpg",
+      "00034.jpg",
+      "00035.jpg",
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg"
+    ],
+    "offset": {
+      "left": 114,
+      "right": 260,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/hockey/00000.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "3877b1a2b78b714ce79a196a383a43ebaae67b9480937fcd33aded39799469ee"
+      },
+      {
+        "file": "data/hockey/00001.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "cffeb8d6ca5e0067b80c110a8f475c600e64278d618ed9a998f45d01daa334e8"
+      },
+      {
+        "file": "data/hockey/00002.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "dc530cde74a1523085ea957ab9d070cf23a1fce8cfe05291ea3a564be62f81ae"
+      },
+      {
+        "file": "data/hockey/00003.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "3339e62011e20336f7d8a83ae80cd30a35e2c7907d5bf66bff8b3fe1260d268e"
+      },
+      {
+        "file": "data/hockey/00004.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "f4036862a04b1f0f95f0238bdd75a117bfd1d0eb11f76275d640e0dc11b535ee"
+      },
+      {
+        "file": "data/hockey/00005.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "1bbd293c0e9b084fe3ee15ea3982fb9579324c310a2528e95640e618cc8f6af3"
+      },
+      {
+        "file": "data/hockey/00006.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "56132414a0b52aea1ca239e958c1601dcaba3e64a7db48c0a57b0b84f3057f68"
+      },
+      {
+        "file": "data/hockey/00007.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "56396f77df45cbed0653320caef575591fe27e5684ff0c8a5bc645598d42d17d"
+      }
+    ]
+  },
+  {
+    "task_id": "009_style_kite-walk",
+    "category": "style",
+    "sequence": "kite-walk",
+    "davis_split": "train",
+    "source_prompt": "a person carrying kitesurfing equipment along a sandy beach",
+    "target_prompt": "watercolor painting of a person carrying kitesurfing equipment along a sandy beach",
+    "edit_zh": "水彩风格",
+    "source_focus": "person",
+    "target_focus": "watercolor",
+    "config": "config/style/009_style_kite-walk.yaml",
+    "source_total_frames": 80,
+    "start_index": 36,
+    "original_frames": [
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg"
+    ],
+    "offset": {
+      "left": 224,
+      "right": 150,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/kite-walk/00000.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "a9815d547443145a0b21007fbee8deb44f400c4a99c914a95500c580be95cfc0"
+      },
+      {
+        "file": "data/kite-walk/00001.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "d90a97c9a5039647aae762ad5d05f725eccb7fec13342c3d4d8b021d488164e7"
+      },
+      {
+        "file": "data/kite-walk/00002.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "4495b343c2feee46494dd23fdab00e2585fada662f3da8173c6d1db1da881054"
+      },
+      {
+        "file": "data/kite-walk/00003.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "4389598e406b323b2107adf8858eebf46581cfa344e5c6f045810e50925365db"
+      },
+      {
+        "file": "data/kite-walk/00004.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "1bfc9a952b6a5a6ae08566850b642f76b66caf5457ffd9fd735757557db8926e"
+      },
+      {
+        "file": "data/kite-walk/00005.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "543b9e3fd0b8dc9739ed6b72b95ee81895484da4ff1f0400d72f0549cb212dc6"
+      },
+      {
+        "file": "data/kite-walk/00006.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "cc24a85fb52f48b346296c8732b403d1249669b088d9b606e547e2e26b4ed7b2"
+      },
+      {
+        "file": "data/kite-walk/00007.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "998bc666fed2d4ab067da93d15848b4f5e1628209aadfd5b5e1080847e34de20"
+      }
+    ]
+  },
+  {
+    "task_id": "010_style_lindy-hop",
+    "category": "style",
+    "sequence": "lindy-hop",
+    "davis_split": "train",
+    "source_prompt": "people dancing in a room with a wooden floor",
+    "target_prompt": "oil painting of people dancing in a room with a wooden floor",
+    "edit_zh": "油画风格",
+    "source_focus": "people",
+    "target_focus": "oil",
+    "config": "config/style/010_style_lindy-hop.yaml",
+    "source_total_frames": 73,
+    "start_index": 32,
+    "original_frames": [
+      "00032.jpg",
+      "00033.jpg",
+      "00034.jpg",
+      "00035.jpg",
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg"
+    ],
+    "offset": {
+      "left": 192,
+      "right": 182,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/lindy-hop/00000.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "857b0cf9955cb16d3c16b7bf7d9b4dd05b5c5cf3a20beef147e7ce5aac490ce6"
+      },
+      {
+        "file": "data/lindy-hop/00001.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "7b95d83c25182923c8abd1f668999c95b7c9f001f0aa3e413b95cd531978eb32"
+      },
+      {
+        "file": "data/lindy-hop/00002.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "288ea02234382b2d18247b4e0f781e4af55d197cdbdba54a621d586da2b598be"
+      },
+      {
+        "file": "data/lindy-hop/00003.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "42cba2853c8de1b982a29ea542cc21ce3997808b6889d95934c3bf943ff547e5"
+      },
+      {
+        "file": "data/lindy-hop/00004.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "00cc1a2c91ce163cd706c9bce9983e78734545cef4bb8ff02eb01d6741a7a098"
+      },
+      {
+        "file": "data/lindy-hop/00005.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "23db8d3f2323dd750b0030ab397780fc3e2df35834f9d6ac48c783e02e2501c1"
+      },
+      {
+        "file": "data/lindy-hop/00006.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "b54e2477ffee5d5e9c1903cbcccba5d02f3e90cf748d526bcc9cb7c266935c8b"
+      },
+      {
+        "file": "data/lindy-hop/00007.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "64f82c13be7452b95ad510bf517d361be96ac38f0ce7a946f58617067ffb4b08"
+      }
+    ]
+  },
+  {
+    "task_id": "011_style_miami-surf",
+    "category": "style",
+    "sequence": "miami-surf",
+    "davis_split": "train",
+    "source_prompt": "a person surfing on an ocean wave",
+    "target_prompt": "cartoon illustration of a person surfing on an ocean wave",
+    "edit_zh": "卡通风格",
+    "source_focus": "person",
+    "target_focus": "cartoon",
+    "config": "config/style/011_style_miami-surf.yaml",
+    "source_total_frames": 70,
+    "start_index": 31,
+    "original_frames": [
+      "00031.jpg",
+      "00032.jpg",
+      "00033.jpg",
+      "00034.jpg",
+      "00035.jpg",
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg"
+    ],
+    "offset": {
+      "left": 250,
+      "right": 124,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/miami-surf/00000.jpg",
+        "original_frame": "00031.jpg",
+        "sha256": "cbd2a8ec2b5a65fe182d0709407376a70270c3805e04fba372f88e091a53bb88"
+      },
+      {
+        "file": "data/miami-surf/00001.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "bf2e49c0176f762106b8036ac087a4cf3f1a87f04aca24eca5eb3dfea90d5118"
+      },
+      {
+        "file": "data/miami-surf/00002.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "2948dc7ab17499088ec46f3d2c15fd4bb8bcad44e67db4be7c0108d5a8347a88"
+      },
+      {
+        "file": "data/miami-surf/00003.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "712aa281d930e0e1d07dcecabe71dd5e417538d8022178bc7fc7994945874239"
+      },
+      {
+        "file": "data/miami-surf/00004.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "86722f1808316639ba7f0ccb78674ae364efda3cee991f8a1b9bed50e8f3e09e"
+      },
+      {
+        "file": "data/miami-surf/00005.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "bf683bb62725c3b4bfc948df084e68ccab1c544be5d618bd3743cecba3847ab8"
+      },
+      {
+        "file": "data/miami-surf/00006.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "189ae0ee3a61d2bd117cacd47326ab973d4a2a015f8bfc6d99a46d20f0faf21d"
+      },
+      {
+        "file": "data/miami-surf/00007.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "93f686d127c4b4694352db5dd218215b67928d39521adf7ae04ef28995814650"
+      }
+    ]
+  },
+  {
+    "task_id": "012_style_rollerblade",
+    "category": "style",
+    "sequence": "rollerblade",
+    "davis_split": "train",
+    "source_prompt": "a person rollerblading beside a wall with colorful graffiti",
+    "target_prompt": "pencil sketch of a person rollerblading beside a wall with colorful graffiti",
+    "edit_zh": "铅笔素描",
+    "source_focus": "person",
+    "target_focus": "pencil",
+    "config": "config/style/012_style_rollerblade.yaml",
+    "source_total_frames": 35,
+    "start_index": 13,
+    "original_frames": [
+      "00013.jpg",
+      "00014.jpg",
+      "00015.jpg",
+      "00016.jpg",
+      "00017.jpg",
+      "00018.jpg",
+      "00019.jpg",
+      "00020.jpg"
+    ],
+    "offset": {
+      "left": 168,
+      "right": 206,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/rollerblade/00000.jpg",
+        "original_frame": "00013.jpg",
+        "sha256": "849f760dc2eeed705de6aa928627016da4f5d439f174fcd756ed199eb61c62be"
+      },
+      {
+        "file": "data/rollerblade/00001.jpg",
+        "original_frame": "00014.jpg",
+        "sha256": "dcd8e25e4a4039097deb253a20e2e4cb90bf18e4c06fc256703d92a2a831f6ad"
+      },
+      {
+        "file": "data/rollerblade/00002.jpg",
+        "original_frame": "00015.jpg",
+        "sha256": "fb82e199cb68fb4e753bcd1127fa460c6e683c253020ed92be2cd59d4cdd3f93"
+      },
+      {
+        "file": "data/rollerblade/00003.jpg",
+        "original_frame": "00016.jpg",
+        "sha256": "5df301c6af72dfe67103aa7ed5f3650d6f751bc555455116fd9999d7ae7e251b"
+      },
+      {
+        "file": "data/rollerblade/00004.jpg",
+        "original_frame": "00017.jpg",
+        "sha256": "5ef00c232b0cf83e081a43be5fc2d3f54dfab93c28569cdc3ddc28c209bd7ff7"
+      },
+      {
+        "file": "data/rollerblade/00005.jpg",
+        "original_frame": "00018.jpg",
+        "sha256": "1485e65101fac490c19fe44cd14e4b70b7f6752302925ff9e089a3969d5be7ea"
+      },
+      {
+        "file": "data/rollerblade/00006.jpg",
+        "original_frame": "00019.jpg",
+        "sha256": "301fa16d2256e3a03d386d8011ccc6ef4403a96c429115e4c1bd52e8fe4ad17c"
+      },
+      {
+        "file": "data/rollerblade/00007.jpg",
+        "original_frame": "00020.jpg",
+        "sha256": "0b5ee65fe469523bdeb73a12c562395fb42a58a0e7c2af2eb6cf2322cb6ce342"
+      }
+    ]
+  },
+  {
+    "task_id": "013_style_skate-park",
+    "category": "style",
+    "sequence": "skate-park",
+    "davis_split": "train",
+    "source_prompt": "a skateboarder riding in a concrete skate park",
+    "target_prompt": "watercolor painting of a skateboarder riding in a concrete skate park",
+    "edit_zh": "水彩风格",
+    "source_focus": "skateboarder",
+    "target_focus": "watercolor",
+    "config": "config/style/013_style_skate-park.yaml",
+    "source_total_frames": 80,
+    "start_index": 36,
+    "original_frames": [
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg"
+    ],
+    "offset": {
+      "left": 374,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/skate-park/00000.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "dfd37c8767346889c77414d5c64c5247ce4016b7c8839e282c36f7effcfdfa38"
+      },
+      {
+        "file": "data/skate-park/00001.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "63967d541d7caac4a51d90f52b14413d75a3264ebc5d38ebf5e8111ddb028f26"
+      },
+      {
+        "file": "data/skate-park/00002.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "d9e5e220bfd537e703359ae62d5c3eeb28c0b0b80075d8ce423857086242240d"
+      },
+      {
+        "file": "data/skate-park/00003.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "91ab6e7f8ec1b902d55726327006dc114ac196eba891f89297df249f4adbd1dc"
+      },
+      {
+        "file": "data/skate-park/00004.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "a7892870af1faf45ca06c586f3fee06a4c18a9228b0f4ae06b3074077af8f6d6"
+      },
+      {
+        "file": "data/skate-park/00005.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "15f99cdd271e7964d9994f89e2541783f762f6beea062a3725de8d4c270d4417"
+      },
+      {
+        "file": "data/skate-park/00006.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "0b6b48e26197ebc910fb052dd618c80222105088e3c8bee68f71413df01f8e0d"
+      },
+      {
+        "file": "data/skate-park/00007.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "3cca25a9c5d553882e18f8d76aa620f08db26405376eb98cc40d7b12cccb4bf6"
+      }
+    ]
+  },
+  {
+    "task_id": "014_style_snowboard",
+    "category": "style",
+    "sequence": "snowboard",
+    "davis_split": "train",
+    "source_prompt": "a person snowboarding down a snowy slope",
+    "target_prompt": "oil painting of a person snowboarding down a snowy slope",
+    "edit_zh": "油画风格",
+    "source_focus": "person",
+    "target_focus": "oil",
+    "config": "config/style/014_style_snowboard.yaml",
+    "source_total_frames": 66,
+    "start_index": 29,
+    "original_frames": [
+      "00029.jpg",
+      "00030.jpg",
+      "00031.jpg",
+      "00032.jpg",
+      "00033.jpg",
+      "00034.jpg",
+      "00035.jpg",
+      "00036.jpg"
+    ],
+    "offset": {
+      "left": 90,
+      "right": 284,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/snowboard/00000.jpg",
+        "original_frame": "00029.jpg",
+        "sha256": "585c75f49f73a6138cd32c0599627097da364d691aca37df25307150bdcf592b"
+      },
+      {
+        "file": "data/snowboard/00001.jpg",
+        "original_frame": "00030.jpg",
+        "sha256": "5e86aa0af467b085d93b1ada89758fadbe03a26b7eaa62f2bd214abbb64b0c73"
+      },
+      {
+        "file": "data/snowboard/00002.jpg",
+        "original_frame": "00031.jpg",
+        "sha256": "f9820d64d4e3096efa2cc4a0e1e9506eaf2262fea2c498786f5cdd24dd857fc6"
+      },
+      {
+        "file": "data/snowboard/00003.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "c92acecbbfd0b6d62758dc083a1898d8450c96bfe8544d8658ce5557a63fdd0a"
+      },
+      {
+        "file": "data/snowboard/00004.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "c4799431c5b74305d0d5fd452843c2fcb94aaab60722279b4c1ebc43c62a3c35"
+      },
+      {
+        "file": "data/snowboard/00005.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "47285bd079fcc085207540e0fd1e48123b5215a05342f7bcc81423cf5121289c"
+      },
+      {
+        "file": "data/snowboard/00006.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "8b798876ab7f02499e4d7e929fd1d25d0d031aa114e3961da3ba88687fa7d6d1"
+      },
+      {
+        "file": "data/snowboard/00007.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "e44c0748c0ded8267e57062721c14c683e090dc16422ab44d437b064464d953b"
+      }
+    ]
+  },
+  {
+    "task_id": "015_style_surf",
+    "category": "style",
+    "sequence": "surf",
+    "davis_split": "train",
+    "source_prompt": "a person windsurfing across the sea with a green sail",
+    "target_prompt": "cartoon illustration of a person windsurfing across the sea with a green sail",
+    "edit_zh": "卡通风格",
+    "source_focus": "person",
+    "target_focus": "cartoon",
+    "config": "config/style/015_style_surf.yaml",
+    "source_total_frames": 55,
+    "start_index": 23,
+    "original_frames": [
+      "00023.jpg",
+      "00024.jpg",
+      "00025.jpg",
+      "00026.jpg",
+      "00027.jpg",
+      "00028.jpg",
+      "00029.jpg",
+      "00030.jpg"
+    ],
+    "offset": {
+      "left": 351,
+      "right": 23,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/surf/00000.jpg",
+        "original_frame": "00023.jpg",
+        "sha256": "d21b45d54f52b70a8276cbc5361aed6cd11a7ba4ef6f81146d6f9994389463cb"
+      },
+      {
+        "file": "data/surf/00001.jpg",
+        "original_frame": "00024.jpg",
+        "sha256": "7380d518e5ee4f8786e1d0a82b9f7badfe76e47fdc52df87524c813e22b618bf"
+      },
+      {
+        "file": "data/surf/00002.jpg",
+        "original_frame": "00025.jpg",
+        "sha256": "0f897f02527b2db4380337d5bfe1e48f28d4c910b6c02f75aee3eb5ffb97475e"
+      },
+      {
+        "file": "data/surf/00003.jpg",
+        "original_frame": "00026.jpg",
+        "sha256": "5d31049b5fc8fdfaa97a0eef252f33867fcb3a16647d599e9dc42ebff93318f0"
+      },
+      {
+        "file": "data/surf/00004.jpg",
+        "original_frame": "00027.jpg",
+        "sha256": "80c8a8d8467e20515905ba4c4156f394a4447d4981b63e329950727a64f19f76"
+      },
+      {
+        "file": "data/surf/00005.jpg",
+        "original_frame": "00028.jpg",
+        "sha256": "fec673319c27cb6bd5968cf004df1843e864a8327b0bd39262b1e8df57a876a8"
+      },
+      {
+        "file": "data/surf/00006.jpg",
+        "original_frame": "00029.jpg",
+        "sha256": "6e9bfef03d5591735721ab6361f7086a619da88ec61f3d3ebd3e8e27dd143c21"
+      },
+      {
+        "file": "data/surf/00007.jpg",
+        "original_frame": "00030.jpg",
+        "sha256": "591cd10da9543d35b21f430658e874d959ba7bb65d0beaffd206696772a1cb84"
+      }
+    ]
+  },
+  {
+    "task_id": "016_object_bear",
+    "category": "object",
+    "sequence": "bear",
+    "davis_split": "train",
+    "source_prompt": "a bear walking on rocks beside a stone wall",
+    "target_prompt": "a tiger walking on rocks beside a stone wall",
+    "edit_zh": "熊变老虎",
+    "source_focus": "bear",
+    "target_focus": "tiger",
+    "config": "config/object/016_object_bear.yaml",
+    "source_total_frames": 82,
+    "start_index": 37,
+    "original_frames": [
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg",
+      "00044.jpg"
+    ],
+    "offset": {
+      "left": 56,
+      "right": 318,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/bear/00000.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "d3a14a78a62e55224872b96f5eb9eaaf9a9b448652dc1459619e8f109f29f800"
+      },
+      {
+        "file": "data/bear/00001.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "c72daccdbff3d34e18ffdb5c4d088c1ac08b9e68855f14f06438f1e4da4f34bb"
+      },
+      {
+        "file": "data/bear/00002.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "3031eeb9a509dc4a924f4423dcba82894d2d082a0fd32b38cb0be37e725429c1"
+      },
+      {
+        "file": "data/bear/00003.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "e9e1580b5155172a13a1fd43092a9a68964b081e1a0728ce0743b073e579d9ca"
+      },
+      {
+        "file": "data/bear/00004.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "b5ec5eab9e82b2ed7f29ba8576fc50e55b0caf2090864e57f8a13b240cdc4490"
+      },
+      {
+        "file": "data/bear/00005.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "6117a95b93ba40ebc6cd7ea61881e04f3d7de32b57776afa104e76fef315f0fc"
+      },
+      {
+        "file": "data/bear/00006.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "a0aba371fa3f6d6c0d2dc90d754fc447dfcc4c2b9a1b4abd8ba36ee71c68e7b7"
+      },
+      {
+        "file": "data/bear/00007.jpg",
+        "original_frame": "00044.jpg",
+        "sha256": "67630cc8c40f1bf5b2cb22bb1b2025d1717a2f44cc1f1eb4005f60f71deaf6b8"
+      }
+    ]
+  },
+  {
+    "task_id": "017_object_boat",
+    "category": "object",
+    "sequence": "boat",
+    "davis_split": "train",
+    "source_prompt": "a boat moving across the water near a rocky shore",
+    "target_prompt": "a yacht moving across the water near a rocky shore",
+    "edit_zh": "船变游艇",
+    "source_focus": "boat",
+    "target_focus": "yacht",
+    "config": "config/object/017_object_boat.yaml",
+    "source_total_frames": 75,
+    "start_index": 33,
+    "original_frames": [
+      "00033.jpg",
+      "00034.jpg",
+      "00035.jpg",
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg"
+    ],
+    "offset": {
+      "left": 122,
+      "right": 252,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/boat/00000.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "9b62f8afbc5be0848448b99bffb5d0e63a4720ffee23626cbc61658d578a7e5b"
+      },
+      {
+        "file": "data/boat/00001.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "69f014242aa189e2d76ed167de0792c2e7bdbd9c5f6fa503c516b21ede3c9c72"
+      },
+      {
+        "file": "data/boat/00002.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "6a8cfd0b1d21101446fa26f8b654bc2bd72e891ee4993da2feae113ec48a30e7"
+      },
+      {
+        "file": "data/boat/00003.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "c4d0b176ca57285f7cd203573b4be22fb56137afdcd1c91232204587c70ecf9a"
+      },
+      {
+        "file": "data/boat/00004.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "77bb3023540c56a96c5a79563b0e9575e1d1eb6f53cb6effa38c65fc96be9dea"
+      },
+      {
+        "file": "data/boat/00005.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "55ed3eb16b070b0cb2310e2fffaf31cc6f8fa3776c0d702ff4ef28b9e9fa16ae"
+      },
+      {
+        "file": "data/boat/00006.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "0f3689fec0a0b12e88974a98b7bcd4e63ef10918436b09590a3e476968f6cd54"
+      },
+      {
+        "file": "data/boat/00007.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "d885b17e47208be5c4867b0965e7eebf6b21b9dba830bd4e9cdce9d9ea05819d"
+      }
+    ]
+  },
+  {
+    "task_id": "018_object_bus",
+    "category": "object",
+    "sequence": "bus",
+    "davis_split": "train",
+    "source_prompt": "a bus driving along a city street",
+    "target_prompt": "a tram driving along a city street",
+    "edit_zh": "公交车变有轨电车",
+    "source_focus": "bus",
+    "target_focus": "tram",
+    "config": "config/object/018_object_bus.yaml",
+    "source_total_frames": 80,
+    "start_index": 36,
+    "original_frames": [
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg"
+    ],
+    "offset": {
+      "left": 156,
+      "right": 218,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/bus/00000.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "f46ee3a9f3c612df5239a204c416034ba74fa3ff8c13488b6fc1d1692f5113dc"
+      },
+      {
+        "file": "data/bus/00001.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "e1b865d72c2456b7e5df96568160e00ad7f5911fabe03afde0b015def1c0c3bd"
+      },
+      {
+        "file": "data/bus/00002.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "139bdfaa04fe37d7940e328a22fbf6bec45f7ecb5cbbbd646c3aff4fc6568941"
+      },
+      {
+        "file": "data/bus/00003.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "6c9b9b2a80f6cd362806fbd9325c0f96e03447cb3e8691cf9a1adab8cbbe67fc"
+      },
+      {
+        "file": "data/bus/00004.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "8c63ec63a141d61e351f9e09c408bc7571ef56878895844ad42f6f95f33b7836"
+      },
+      {
+        "file": "data/bus/00005.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "05ed26b03d077b8a2af7a4ddea83221aace31faf089f63d4703b918f01d4af3e"
+      },
+      {
+        "file": "data/bus/00006.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "84c6c44fc6e118f1b6e20bc22268e4849172c72c3e518dd46d7d04b5b6680bdc"
+      },
+      {
+        "file": "data/bus/00007.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "736016c81f0885626085eca6a3356d3f7ecb6b27c1189ccab94687dce4f7220a"
+      }
+    ]
+  },
+  {
+    "task_id": "019_object_car-turn",
+    "category": "object",
+    "sequence": "car-turn",
+    "davis_split": "train",
+    "source_prompt": "a silver jeep driving along a road in the countryside",
+    "target_prompt": "a silver truck driving along a road in the countryside",
+    "edit_zh": "吉普车变卡车",
+    "source_focus": "jeep",
+    "target_focus": "truck",
+    "config": "config/object/019_object_car-turn.yaml",
+    "source_total_frames": 80,
+    "start_index": 36,
+    "original_frames": [
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg"
+    ],
+    "offset": {
+      "left": 341,
+      "right": 33,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/car-turn/00000.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "ba6e27e6b5392d1246950551daea1bb9d7dccb655b9b79b003980fa04ee9cdd2"
+      },
+      {
+        "file": "data/car-turn/00001.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "2aed49718f0b1498944d08cc55b306e8f76e8ec68b78c8d64ada8d7a8ea1e1bd"
+      },
+      {
+        "file": "data/car-turn/00002.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "f657b85b8f1bc3ab7a678a8ffe952fbe1a0a9348c5cb683ed4fcc770465af543"
+      },
+      {
+        "file": "data/car-turn/00003.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "9bc9398537dac9d9133de44317f96a3643b9e3856b358189fe3f60dc9177548f"
+      },
+      {
+        "file": "data/car-turn/00004.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "f01cefa29a8841996f716b8c53d95ed0518ea40376916f0c2018b66c8062498b"
+      },
+      {
+        "file": "data/car-turn/00005.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "7dda83c3c4593c2bf6fb54860270b31904ae19f13cee0bc6f7b85a681c62d855"
+      },
+      {
+        "file": "data/car-turn/00006.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "205c7ce8d6a44f81dc8ec7896210f8d96b11b5017b80b2fc86ff9ea78dbda36c"
+      },
+      {
+        "file": "data/car-turn/00007.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "7efe8849c1c1b0bd031781e49d1eded5812f8ef0898513eea233b57190c576f0"
+      }
+    ]
+  },
+  {
+    "task_id": "020_object_elephant",
+    "category": "object",
+    "sequence": "elephant",
+    "davis_split": "train",
+    "source_prompt": "an elephant walking among rocks in an enclosure",
+    "target_prompt": "a mammoth walking among rocks in an enclosure",
+    "edit_zh": "大象变猛犸象",
+    "source_focus": "elephant",
+    "target_focus": "mammoth",
+    "config": "config/object/020_object_elephant.yaml",
+    "source_total_frames": 80,
+    "start_index": 36,
+    "original_frames": [
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg"
+    ],
+    "offset": {
+      "left": 144,
+      "right": 230,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/elephant/00000.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "89bf79f38f13a964fbf2754898d7320607ec16ee9b4d81b8da98654618123e95"
+      },
+      {
+        "file": "data/elephant/00001.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "3f5e4de80cc9a8a7b954be61f0473c1b67a513cab134865dcc1e255a62c34d0a"
+      },
+      {
+        "file": "data/elephant/00002.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "6358f3400d2d95f842fb6d388b7db2103c1259d39bb4f3e473f9d1f1edca2207"
+      },
+      {
+        "file": "data/elephant/00003.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "2bc4cd67d3472f103c8d7963fac5f0a86844290765d763d9a1e2336aea4ce395"
+      },
+      {
+        "file": "data/elephant/00004.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "09a5dbbf174b4933625c87cfa00a09b77d44d40a16c19707f9b87b726625e89b"
+      },
+      {
+        "file": "data/elephant/00005.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "5aa7e33b6df016157fb85a54079a2d141a6499649a621002f8181a175c9e677a"
+      },
+      {
+        "file": "data/elephant/00006.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "6123d9e95133d8d1db027ccc5c9a91fe0beb4ec75a21fab69b45361f85b051df"
+      },
+      {
+        "file": "data/elephant/00007.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "03b366ca7035896c710bcb6fc5e1012abcd2791ebadd2b2e3dd2c6b89f27b2c5"
+      }
+    ]
+  },
+  {
+    "task_id": "021_object_mallard-water",
+    "category": "object",
+    "sequence": "mallard-water",
+    "davis_split": "train",
+    "source_prompt": "a duck swimming in rippling water",
+    "target_prompt": "a swan swimming in rippling water",
+    "edit_zh": "鸭变天鹅",
+    "source_focus": "duck",
+    "target_focus": "swan",
+    "config": "config/object/021_object_mallard-water.yaml",
+    "source_total_frames": 80,
+    "start_index": 36,
+    "original_frames": [
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg"
+    ],
+    "offset": {
+      "left": 140,
+      "right": 234,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/mallard-water/00000.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "293516e95c0c5eb5b3e0ae1392528292589ca4ceae3e4a6208280a9dc39bac86"
+      },
+      {
+        "file": "data/mallard-water/00001.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "c7709e5908ce36698bb2e81d8efe84f1426161abddd891c8806696ddc4d24717"
+      },
+      {
+        "file": "data/mallard-water/00002.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "fc3275b71ecf0a2549836ca14e4860444d93194ee345ea3ee5d96a4f69c42c2d"
+      },
+      {
+        "file": "data/mallard-water/00003.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "3176dfc81fff13a41092608206f7d55fb2258a02e1f6cbd5c8108974bed68e68"
+      },
+      {
+        "file": "data/mallard-water/00004.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "7984f07985876edf90ff12c6f57f999739d743176fb789f5e838fd29de01a436"
+      },
+      {
+        "file": "data/mallard-water/00005.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "87250ec41c481aca675376d05753f72dd31f891c74091301fbbe4a9929f4a07e"
+      },
+      {
+        "file": "data/mallard-water/00006.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "fc7d7e87e6b56a3a79cf000b5ac32faf7a391924566b5ece5224816ced964a30"
+      },
+      {
+        "file": "data/mallard-water/00007.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "9108d79e6090b41c134a2fff2990b74e6b272288cab8e631ec3b4e290d3550e6"
+      }
+    ]
+  },
+  {
+    "task_id": "022_object_rhino",
+    "category": "object",
+    "sequence": "rhino",
+    "davis_split": "train",
+    "source_prompt": "a rhinoceros walking among rocks near a tree",
+    "target_prompt": "a hippopotamus walking among rocks near a tree",
+    "edit_zh": "犀牛变河马",
+    "source_focus": "rhinoceros",
+    "target_focus": "hippopotamus",
+    "config": "config/object/022_object_rhino.yaml",
+    "source_total_frames": 90,
+    "start_index": 41,
+    "original_frames": [
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg",
+      "00044.jpg",
+      "00045.jpg",
+      "00046.jpg",
+      "00047.jpg",
+      "00048.jpg"
+    ],
+    "offset": {
+      "left": 128,
+      "right": 246,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/rhino/00000.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "bc5fd69128a909dbd5095269637daddc6313790e2c156112ba9793ae9f3024e1"
+      },
+      {
+        "file": "data/rhino/00001.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "598e3613ee54c916645174195a9256d88fcc89c924358536f8bd1be5f3ae19db"
+      },
+      {
+        "file": "data/rhino/00002.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "ca3a1f34eb762c4c04a03a2dfa03e2a5498788dfc16a73f48592b6fd5319e6cf"
+      },
+      {
+        "file": "data/rhino/00003.jpg",
+        "original_frame": "00044.jpg",
+        "sha256": "5ea71f39d54e55e8428832c0813dd5f87c9d4510c5d588318bdce3972b0b7d1a"
+      },
+      {
+        "file": "data/rhino/00004.jpg",
+        "original_frame": "00045.jpg",
+        "sha256": "3fb0ad0c1813a300788067950d577295bc80f35d9d933671185521f931f67d6f"
+      },
+      {
+        "file": "data/rhino/00005.jpg",
+        "original_frame": "00046.jpg",
+        "sha256": "c0b7417d5fa9b466563fc3134f718b0fb31c9b8c3cdfae0a60a9850829290f92"
+      },
+      {
+        "file": "data/rhino/00006.jpg",
+        "original_frame": "00047.jpg",
+        "sha256": "d13e29be9ecbf25edde903cfecfbea710d2c1eb2c3c5802806495f7e429dd52e"
+      },
+      {
+        "file": "data/rhino/00007.jpg",
+        "original_frame": "00048.jpg",
+        "sha256": "ab147f4e7fa50c41eea29a06f2ede64010bd8ac20711e11046933ab0bf3f566f"
+      }
+    ]
+  },
+  {
+    "task_id": "023_object_blackswan",
+    "category": "object",
+    "sequence": "blackswan",
+    "davis_split": "val",
+    "source_prompt": "a black swan swimming in a pond near green plants",
+    "target_prompt": "a black goose swimming in a pond near green plants",
+    "edit_zh": "天鹅变鹅",
+    "source_focus": "swan",
+    "target_focus": "goose",
+    "config": "config/object/023_object_blackswan.yaml",
+    "source_total_frames": 50,
+    "start_index": 21,
+    "original_frames": [
+      "00021.jpg",
+      "00022.jpg",
+      "00023.jpg",
+      "00024.jpg",
+      "00025.jpg",
+      "00026.jpg",
+      "00027.jpg",
+      "00028.jpg"
+    ],
+    "offset": {
+      "left": 96,
+      "right": 278,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/blackswan/00000.jpg",
+        "original_frame": "00021.jpg",
+        "sha256": "dbc7914cfdf1d69e9d301a02c535ce3708ed027d5b152bebb428cdba9a9db88b"
+      },
+      {
+        "file": "data/blackswan/00001.jpg",
+        "original_frame": "00022.jpg",
+        "sha256": "6c1b340446e23566c3eac711fd3e6b039ac45dbcaead4fedea4dfe3dfa6b66e6"
+      },
+      {
+        "file": "data/blackswan/00002.jpg",
+        "original_frame": "00023.jpg",
+        "sha256": "dc4c6dd389852985cdbca956ce36bd7d987ada18eb9bd2ed0551a875b852f7e8"
+      },
+      {
+        "file": "data/blackswan/00003.jpg",
+        "original_frame": "00024.jpg",
+        "sha256": "8bc6ee28025a1657039afcee74bb4f28ac2a1cfdae30bd206de09f09d68c865e"
+      },
+      {
+        "file": "data/blackswan/00004.jpg",
+        "original_frame": "00025.jpg",
+        "sha256": "c8b2cc99a0459a681f625542d2a2cd0f35bc00f886dcd167cb28445f13c13907"
+      },
+      {
+        "file": "data/blackswan/00005.jpg",
+        "original_frame": "00026.jpg",
+        "sha256": "e36f55efac7c1bc3de0c92de00f76004c19d81f2b5ef4963db1741aa155f68fc"
+      },
+      {
+        "file": "data/blackswan/00006.jpg",
+        "original_frame": "00027.jpg",
+        "sha256": "1033f60cdea0ff6ed196d09e6a9ebd40d0ca9986739695928397b05c61895eee"
+      },
+      {
+        "file": "data/blackswan/00007.jpg",
+        "original_frame": "00028.jpg",
+        "sha256": "9a19e5ef1e51be7b1328d03a54c50e77c3def925250e057df1f8d42b41bb7853"
+      }
+    ]
+  },
+  {
+    "task_id": "024_object_camel",
+    "category": "object",
+    "sequence": "camel",
+    "davis_split": "val",
+    "source_prompt": "a camel walking in a sandy enclosure near a fence",
+    "target_prompt": "a llama walking in a sandy enclosure near a fence",
+    "edit_zh": "骆驼变羊驼",
+    "source_focus": "camel",
+    "target_focus": "llama",
+    "config": "config/object/024_object_camel.yaml",
+    "source_total_frames": 90,
+    "start_index": 41,
+    "original_frames": [
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg",
+      "00044.jpg",
+      "00045.jpg",
+      "00046.jpg",
+      "00047.jpg",
+      "00048.jpg"
+    ],
+    "offset": {
+      "left": 187,
+      "right": 187,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/camel/00000.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "5c9448335a5412a7cc57339d8a94baa0a4cded7f3390fbb6594d3111ff337c7a"
+      },
+      {
+        "file": "data/camel/00001.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "9c8abcce7dd0e5dc3f648651ee0861a9d641cb69b72fbae047035aebf3bf0c3a"
+      },
+      {
+        "file": "data/camel/00002.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "d7290f75be13e7e9d73f2fd10c4ec591773ab99159004744eff965692c8bc123"
+      },
+      {
+        "file": "data/camel/00003.jpg",
+        "original_frame": "00044.jpg",
+        "sha256": "e6457d0baa2c65588aff8d4bb0d5357c89ca6c0b11459c590940f6c0464605d2"
+      },
+      {
+        "file": "data/camel/00004.jpg",
+        "original_frame": "00045.jpg",
+        "sha256": "a355eb8c83f8ee53b4efb248fc008cead60f8f970c1ddc5f85cbe3e1bb4711ae"
+      },
+      {
+        "file": "data/camel/00005.jpg",
+        "original_frame": "00046.jpg",
+        "sha256": "53116bd66f9c64b192bd3b1f1177e2c2ec611225b389314cdc86544038677a95"
+      },
+      {
+        "file": "data/camel/00006.jpg",
+        "original_frame": "00047.jpg",
+        "sha256": "d071fe5b76d6b4aba5bbd61ab18fc24e5a9117fce02bd914a05e044a406cf2b0"
+      },
+      {
+        "file": "data/camel/00007.jpg",
+        "original_frame": "00048.jpg",
+        "sha256": "ab2f065b4bcc8109af0c12ecd9050346ac3d0b0055f3ff14a748a1ff9e1b2460"
+      }
+    ]
+  },
+  {
+    "task_id": "025_object_cows",
+    "category": "object",
+    "sequence": "cows",
+    "davis_split": "val",
+    "source_prompt": "a cow walking on the ground beside a grassy hillside",
+    "target_prompt": "a zebra walking on the ground beside a grassy hillside",
+    "edit_zh": "牛变斑马",
+    "source_focus": "cow",
+    "target_focus": "zebra",
+    "config": "config/object/025_object_cows.yaml",
+    "source_total_frames": 104,
+    "start_index": 48,
+    "original_frames": [
+      "00048.jpg",
+      "00049.jpg",
+      "00050.jpg",
+      "00051.jpg",
+      "00052.jpg",
+      "00053.jpg",
+      "00054.jpg",
+      "00055.jpg"
+    ],
+    "offset": {
+      "left": 108,
+      "right": 266,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/cows/00000.jpg",
+        "original_frame": "00048.jpg",
+        "sha256": "467cbf0def71bcfec1f446f5f559799a3d83fe68ae7b6906d95d77ab15f6b568"
+      },
+      {
+        "file": "data/cows/00001.jpg",
+        "original_frame": "00049.jpg",
+        "sha256": "1b5070b354ac8677fc035ac29d4ece647ac08bf03543ff6ae0ba360a847b9fa0"
+      },
+      {
+        "file": "data/cows/00002.jpg",
+        "original_frame": "00050.jpg",
+        "sha256": "b2685f7b2a7eb8282db8950688956bb21ed1c6a90902880b6e0bdff2cab27eda"
+      },
+      {
+        "file": "data/cows/00003.jpg",
+        "original_frame": "00051.jpg",
+        "sha256": "4d1c7530d6a4e44401e51dbf352cfbfa856b3a02a3924ba507edd0d94be2a1f5"
+      },
+      {
+        "file": "data/cows/00004.jpg",
+        "original_frame": "00052.jpg",
+        "sha256": "fc7b0b0403bc7bc85629de720098d36633c82c5b61d8694e0112c490a4c9f1c4"
+      },
+      {
+        "file": "data/cows/00005.jpg",
+        "original_frame": "00053.jpg",
+        "sha256": "2b4e3be582d9c0382ac0faa53e92eeb5534f7111a18cb4077322304a82b1717f"
+      },
+      {
+        "file": "data/cows/00006.jpg",
+        "original_frame": "00054.jpg",
+        "sha256": "9271ce2dde23cde919342d62aaf7859cf60ebaad73d2bcdef1308effe0a08929"
+      },
+      {
+        "file": "data/cows/00007.jpg",
+        "original_frame": "00055.jpg",
+        "sha256": "8301ff920548689b535a416976b53b4797cf6b9bde117f425fb2ffa3a9137352"
+      }
+    ]
+  },
+  {
+    "task_id": "026_object_dog",
+    "category": "object",
+    "sequence": "dog",
+    "davis_split": "val",
+    "source_prompt": "a dog walking over dry grass",
+    "target_prompt": "a wolf walking over dry grass",
+    "edit_zh": "狗变狼",
+    "source_focus": "dog",
+    "target_focus": "wolf",
+    "config": "config/object/026_object_dog.yaml",
+    "source_total_frames": 60,
+    "start_index": 26,
+    "original_frames": [
+      "00026.jpg",
+      "00027.jpg",
+      "00028.jpg",
+      "00029.jpg",
+      "00030.jpg",
+      "00031.jpg",
+      "00032.jpg",
+      "00033.jpg"
+    ],
+    "offset": {
+      "left": 82,
+      "right": 292,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/dog/00000.jpg",
+        "original_frame": "00026.jpg",
+        "sha256": "2fae2847068bd50a73d56064286342b66a47cc6e9c9f208bf5c7e24f4c1c5272"
+      },
+      {
+        "file": "data/dog/00001.jpg",
+        "original_frame": "00027.jpg",
+        "sha256": "298bd94102ab0585684c64eae08a2b1d847bf3e0a2d09cfc0f36360102a05055"
+      },
+      {
+        "file": "data/dog/00002.jpg",
+        "original_frame": "00028.jpg",
+        "sha256": "f4ab7f9e967fd34df94c1a55d12390c4572b2f0c5b01b8c8ce07fa9d1e3faf5c"
+      },
+      {
+        "file": "data/dog/00003.jpg",
+        "original_frame": "00029.jpg",
+        "sha256": "8e22d83fee77abdc71351ca17ee7d222a4b530b74f550ff00753eddfbc0c978d"
+      },
+      {
+        "file": "data/dog/00004.jpg",
+        "original_frame": "00030.jpg",
+        "sha256": "185b1ab00dbce23b19a794e3f68837f3657420ad2a023178428bb9a47a91500c"
+      },
+      {
+        "file": "data/dog/00005.jpg",
+        "original_frame": "00031.jpg",
+        "sha256": "b7ea4b68f5e3242f4b6422bd3b1bb1f7aa4788ce324a1e22b1e31463fda673ad"
+      },
+      {
+        "file": "data/dog/00006.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "03b6e843d2dbe3dd44d6ad3f3172e301eea158b848b6f9e9dca880d3df891196"
+      },
+      {
+        "file": "data/dog/00007.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "df96346ba78d3f08b8e65af81f784db426eec8eb52a91e4ef94d93226cb59d88"
+      }
+    ]
+  },
+  {
+    "task_id": "027_object_goat",
+    "category": "object",
+    "sequence": "goat",
+    "davis_split": "val",
+    "source_prompt": "a goat standing on a rocky mountainside",
+    "target_prompt": "a deer standing on a rocky mountainside",
+    "edit_zh": "山羊变鹿",
+    "source_focus": "goat",
+    "target_focus": "deer",
+    "config": "config/object/027_object_goat.yaml",
+    "source_total_frames": 90,
+    "start_index": 41,
+    "original_frames": [
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg",
+      "00044.jpg",
+      "00045.jpg",
+      "00046.jpg",
+      "00047.jpg",
+      "00048.jpg"
+    ],
+    "offset": {
+      "left": 374,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/goat/00000.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "86a7ee4656972c355f0208ef5d0cfc490ab6595f23896be07c19571792cf6a1c"
+      },
+      {
+        "file": "data/goat/00001.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "62c501ca4b3f902af8b9550d1b875479137af81770efdbe831a2fb312f9caf52"
+      },
+      {
+        "file": "data/goat/00002.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "3eccb49ec5d8d584aa2f71cf288ea42545ef5a20a6d6d688f29e638d8d5492c8"
+      },
+      {
+        "file": "data/goat/00003.jpg",
+        "original_frame": "00044.jpg",
+        "sha256": "48c216a7af4aeffe951cdc2f052adf5345c51d66e55d1b3beb8d27b4c2e5d177"
+      },
+      {
+        "file": "data/goat/00004.jpg",
+        "original_frame": "00045.jpg",
+        "sha256": "6a53c99d40c83b30d796a60f79c5b18b85fc04776d22c8eb528d1a4c2c5c2baf"
+      },
+      {
+        "file": "data/goat/00005.jpg",
+        "original_frame": "00046.jpg",
+        "sha256": "bfecda78701f5641cb1020172ce43c63d3d9d219a2180adc2fe9e9c952f05739"
+      },
+      {
+        "file": "data/goat/00006.jpg",
+        "original_frame": "00047.jpg",
+        "sha256": "51726194cb2cf9f77afe8eb1a71bcfaa15989fd1b67ca5fb37a573a678657bc6"
+      },
+      {
+        "file": "data/goat/00007.jpg",
+        "original_frame": "00048.jpg",
+        "sha256": "a9cd9ced0fb40d02b46341b35ad26f61b61740bcf07b00f42f12c60bd118d59b"
+      }
+    ]
+  },
+  {
+    "task_id": "028_object_gold-fish",
+    "category": "object",
+    "sequence": "gold-fish",
+    "davis_split": "val",
+    "source_prompt": "fish swimming in a blue aquarium",
+    "target_prompt": "jellyfish swimming in a blue aquarium",
+    "edit_zh": "鱼变水母",
+    "source_focus": "fish",
+    "target_focus": "jellyfish",
+    "config": "config/object/028_object_gold-fish.yaml",
+    "source_total_frames": 78,
+    "start_index": 35,
+    "original_frames": [
+      "00035.jpg",
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg"
+    ],
+    "offset": {
+      "left": 198,
+      "right": 176,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/gold-fish/00000.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "02e306f30bb5bef2a9ecfc276f538c2bef1af58a8932bdaa113104a897905e71"
+      },
+      {
+        "file": "data/gold-fish/00001.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "b4c985a91e10668ce46504c4994d25e439b12e57bc4ce2ea9600f1c7d4159b71"
+      },
+      {
+        "file": "data/gold-fish/00002.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "76a67fd28d06953cd8937e3cc825e2cc261d5e794f240a6812adbee1fd1b9357"
+      },
+      {
+        "file": "data/gold-fish/00003.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "c951764e92dd0023703b1a5f0f700002d120fbeec3af556d14d396ba72eb0328"
+      },
+      {
+        "file": "data/gold-fish/00004.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "42c08e58200ead2ee3940984172e4187497281d1c12e028a31841be8cdf3a224"
+      },
+      {
+        "file": "data/gold-fish/00005.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "088e2fafc843f213e871ecd0d914a78c424aae4a37a7340befd8c43191ac2c51"
+      },
+      {
+        "file": "data/gold-fish/00006.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "264b541b5c9734f6328363ba9f2dfc98731f607ee7c1e85577bee6a7b794e3a4"
+      },
+      {
+        "file": "data/gold-fish/00007.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "1c5b30cbcac5d354c25681c4b3d84a3e89b4967aee2a1bd79f5210ae427673aa"
+      }
+    ]
+  },
+  {
+    "task_id": "029_object_pigs",
+    "category": "object",
+    "sequence": "pigs",
+    "davis_split": "val",
+    "source_prompt": "pigs walking on dirt in an enclosure",
+    "target_prompt": "sheep walking on dirt in an enclosure",
+    "edit_zh": "猪变绵羊",
+    "source_focus": "pigs",
+    "target_focus": "sheep",
+    "config": "config/object/029_object_pigs.yaml",
+    "source_total_frames": 79,
+    "start_index": 35,
+    "original_frames": [
+      "00035.jpg",
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg"
+    ],
+    "offset": {
+      "left": 140,
+      "right": 234,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/pigs/00000.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "94bd5603cfe0ede4b86565d6a4c25840b644dc6fa83800dd1130ff31bbbe61a5"
+      },
+      {
+        "file": "data/pigs/00001.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "9a81b19f1fe897913853896df7e1718318e963bf449394bdf4a8749bcc24f5a3"
+      },
+      {
+        "file": "data/pigs/00002.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "606e0b5fee8b70066bf2b223b9654881be9d246a75e971f040f865d5902bfecc"
+      },
+      {
+        "file": "data/pigs/00003.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "d67c029662b6e104bca7ce9d9a482d89eaf38646326e0e0d30258b3f3bc4e5bb"
+      },
+      {
+        "file": "data/pigs/00004.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "931ba72aac8f12d31ecbf532f9065915c2ebd8b412699f1ee9f9fa1257d4e88a"
+      },
+      {
+        "file": "data/pigs/00005.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "152a179b51f405b863627c0f7dcda667d53f0ed15db601cb3d88e9e658a87321"
+      },
+      {
+        "file": "data/pigs/00006.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "6465e48b2d851e1310d75b5f88f13828974bf9ec2fcaa8d097e017c3d314be0c"
+      },
+      {
+        "file": "data/pigs/00007.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "0a5c67aecb9558e05aafb45861d23d3cff0d88365145d4e05ba90509e7fe4c17"
+      }
+    ]
+  },
+  {
+    "task_id": "030_object_train",
+    "category": "object",
+    "sequence": "train",
+    "davis_split": "train",
+    "source_prompt": "a toy train moving along tracks in a miniature landscape",
+    "target_prompt": "a toy tram moving along tracks in a miniature landscape",
+    "edit_zh": "玩具火车变玩具有轨电车",
+    "source_focus": "train",
+    "target_focus": "tram",
+    "config": "config/object/030_object_train.yaml",
+    "source_total_frames": 80,
+    "start_index": 36,
+    "original_frames": [
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg"
+    ],
+    "offset": {
+      "left": 204,
+      "right": 170,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/train/00000.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "93d5c1d4d040dc0c5903e1b34e90b773143832daac349e1408a836efc35a5acd"
+      },
+      {
+        "file": "data/train/00001.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "66135e9437ef763aa0ed74ee36daf1a3b1d46bba8a067f5f73afedbb8e57fd65"
+      },
+      {
+        "file": "data/train/00002.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "22f748d089a38283f02c26d24979b0971aca33f8f2d44dfc500c80bb28bc9fa1"
+      },
+      {
+        "file": "data/train/00003.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "d82b8d8bb54f82710784aab15be2acaf105b95712dcf63b0b3ebe209e2536868"
+      },
+      {
+        "file": "data/train/00004.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "7f2a6374b2e040abc738b20b414918be0f3876159d5bf16d4dc186d1e56e24fc"
+      },
+      {
+        "file": "data/train/00005.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "9c684f58a15b8f2912a1a27ae726760c9cf6ea34e86452c4f213bd246c58a57f"
+      },
+      {
+        "file": "data/train/00006.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "38de5daa28990930761344fa84540cdef5c5d863bd765f2a95148233f5e001b9"
+      },
+      {
+        "file": "data/train/00007.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "49b7d0405629a8e849dce97cb877bc6f5a6c5f6f739f8bb9ff2f42257567cd2d"
+      }
+    ]
+  },
+  {
+    "task_id": "031_attribute_classic-car",
+    "category": "attribute",
+    "sequence": "classic-car",
+    "davis_split": "train",
+    "source_prompt": "a black vintage racing car moving past a crowd",
+    "target_prompt": "a red vintage racing car moving past a crowd",
+    "edit_zh": "黑色赛车变红色",
+    "source_focus": "car",
+    "target_focus": "car",
+    "config": "config/attribute/031_attribute_classic-car.yaml",
+    "source_total_frames": 63,
+    "start_index": 27,
+    "original_frames": [
+      "00027.jpg",
+      "00028.jpg",
+      "00029.jpg",
+      "00030.jpg",
+      "00031.jpg",
+      "00032.jpg",
+      "00033.jpg",
+      "00034.jpg"
+    ],
+    "offset": {
+      "left": 187,
+      "right": 187,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/classic-car/00000.jpg",
+        "original_frame": "00027.jpg",
+        "sha256": "93a611d358afa6f2acec240b46b349f936253439e0e2902fda7bab756512ac84"
+      },
+      {
+        "file": "data/classic-car/00001.jpg",
+        "original_frame": "00028.jpg",
+        "sha256": "2c6c09e7f825f5301463204af0a7c64a3265680c58cd0ed94e8972fbfcb976f9"
+      },
+      {
+        "file": "data/classic-car/00002.jpg",
+        "original_frame": "00029.jpg",
+        "sha256": "24264bb647b85deb359c8d73bc7c2e639856f5a9260c67c08ea1c78c5725b233"
+      },
+      {
+        "file": "data/classic-car/00003.jpg",
+        "original_frame": "00030.jpg",
+        "sha256": "a339966cc7f971f7d00aae6574e0f8af89bf0cb92db526e5872658f0450c9c65"
+      },
+      {
+        "file": "data/classic-car/00004.jpg",
+        "original_frame": "00031.jpg",
+        "sha256": "a42e7d5c0337314f3ec0cb6114fddcaeca7ee13ae44185b174e128185ca23249"
+      },
+      {
+        "file": "data/classic-car/00005.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "e11a24e7c613afb7c8ce129e83c9be7706dea411fc8c47f6af78568ad2df4bc3"
+      },
+      {
+        "file": "data/classic-car/00006.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "80122fd356c12184941f16dbf32957599182b575ebd96638f65dc3b688a24c54"
+      },
+      {
+        "file": "data/classic-car/00007.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "683b43c36b31bc2e4a0cbfc009525d8994b01eb9ce14db623c4609ed05f2d7d8"
+      }
+    ]
+  },
+  {
+    "task_id": "032_attribute_cat-girl",
+    "category": "attribute",
+    "sequence": "cat-girl",
+    "davis_split": "train",
+    "source_prompt": "a girl holding a striped cat outdoors",
+    "target_prompt": "a girl holding a white cat outdoors",
+    "edit_zh": "条纹猫变白猫",
+    "source_focus": "cat",
+    "target_focus": "cat",
+    "config": "config/attribute/032_attribute_cat-girl.yaml",
+    "source_total_frames": 89,
+    "start_index": 40,
+    "original_frames": [
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg",
+      "00044.jpg",
+      "00045.jpg",
+      "00046.jpg",
+      "00047.jpg"
+    ],
+    "offset": {
+      "left": 292,
+      "right": 139,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/cat-girl/00000.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "47de6572353da45bf4bf8a6c5ef81653ba9a4471d0b85137166f3c4ba0bc9ee6"
+      },
+      {
+        "file": "data/cat-girl/00001.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "8eba2f4eb654784476691cec69ef3f0f191f2c58b191b478a1a3075710d7f4c7"
+      },
+      {
+        "file": "data/cat-girl/00002.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "99d521ee463f9381aea38bd4c838ae9780d94d4c9747162ae1262bb0913a54b7"
+      },
+      {
+        "file": "data/cat-girl/00003.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "b63857a9d78677725a242251fa956bcfece589fbe01d187017c3eaacc786b8a2"
+      },
+      {
+        "file": "data/cat-girl/00004.jpg",
+        "original_frame": "00044.jpg",
+        "sha256": "1fdc59eeb378d00123b0ff7f0d501dbfd10517ec4ed41584f01b5601fcf6174e"
+      },
+      {
+        "file": "data/cat-girl/00005.jpg",
+        "original_frame": "00045.jpg",
+        "sha256": "0c9a0f0793745e6c63b9b7c6770a0d7cd20913c4922b58d32ac0b6485ea649ee"
+      },
+      {
+        "file": "data/cat-girl/00006.jpg",
+        "original_frame": "00046.jpg",
+        "sha256": "38e732794258da39534f45dc7ad1c02bcabad02d7bccad4677ac5994ca7dee40"
+      },
+      {
+        "file": "data/cat-girl/00007.jpg",
+        "original_frame": "00047.jpg",
+        "sha256": "b06506ccae23542f42d132b0b1eda5124272aeeabd800380013bff5500b80731"
+      }
+    ]
+  },
+  {
+    "task_id": "033_attribute_dogs-scale",
+    "category": "attribute",
+    "sequence": "dogs-scale",
+    "davis_split": "train",
+    "source_prompt": "a dark dog standing on a scale indoors",
+    "target_prompt": "a golden dog standing on a scale indoors",
+    "edit_zh": "深色狗变金色",
+    "source_focus": "dog",
+    "target_focus": "dog",
+    "config": "config/attribute/033_attribute_dogs-scale.yaml",
+    "source_total_frames": 83,
+    "start_index": 37,
+    "original_frames": [
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg",
+      "00044.jpg"
+    ],
+    "offset": {
+      "left": 164,
+      "right": 210,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/dogs-scale/00000.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "e28654c14724d7e9618e7b9c7ad129441306862e8607b1a530ba55b89a05b292"
+      },
+      {
+        "file": "data/dogs-scale/00001.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "1831e92fbf65c056fc92e0815b20c28a01a6661986a2e963bb3c4819bc09bc92"
+      },
+      {
+        "file": "data/dogs-scale/00002.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "693ec1dca141966e550c800d405c88e7c1468792ac065c8e7982c653f4a22108"
+      },
+      {
+        "file": "data/dogs-scale/00003.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "6fb78f0cbec4d8f95162c01fa58ac2e0f0192be2fee3d8218e636b703362d71f"
+      },
+      {
+        "file": "data/dogs-scale/00004.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "d310b09fe6b952147ca116d2b7841b0c2f8b8f94dd49c238cd1376e535b77563"
+      },
+      {
+        "file": "data/dogs-scale/00005.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "b9001e426c76a261495dce7268b31eee1fe81f9f3c0985949ea699c8e4468ead"
+      },
+      {
+        "file": "data/dogs-scale/00006.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "12ed468156eb63896f9ee305736e5c4e7a0c4eae43cc5f55f7d4338f6701b936"
+      },
+      {
+        "file": "data/dogs-scale/00007.jpg",
+        "original_frame": "00044.jpg",
+        "sha256": "07915ddbf2f0489d357f5aa4d9c71cd6730cc18a51226587d4503bd712917ea5"
+      }
+    ]
+  },
+  {
+    "task_id": "034_attribute_flamingo",
+    "category": "attribute",
+    "sequence": "flamingo",
+    "davis_split": "train",
+    "source_prompt": "pale flamingos standing in a pond",
+    "target_prompt": "purple flamingos standing in a pond",
+    "edit_zh": "火烈鸟变紫色",
+    "source_focus": "flamingos",
+    "target_focus": "flamingos",
+    "config": "config/attribute/034_attribute_flamingo.yaml",
+    "source_total_frames": 80,
+    "start_index": 36,
+    "original_frames": [
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg"
+    ],
+    "offset": {
+      "left": 218,
+      "right": 156,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/flamingo/00000.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "78522d8b7dd93efc7369f0bf6c96f057849bf4fad89f2ca144542eeddc10d510"
+      },
+      {
+        "file": "data/flamingo/00001.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "725454c3c540ca99a9a5347fad3778223a24dae0e56e12006f386a1774ec7367"
+      },
+      {
+        "file": "data/flamingo/00002.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "69381642419b29ca0082b3d9657c6a5d65f168caddcc194f6ebd2849cd88d81c"
+      },
+      {
+        "file": "data/flamingo/00003.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "9d11bda88765f7e0694ebef8b954713ecc4003445fca68745081d2ae73f2cdc5"
+      },
+      {
+        "file": "data/flamingo/00004.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "38bb7f36aeaf4aa5489039d0145e115101b78ea06d8e13c83fe92f71aa676cd5"
+      },
+      {
+        "file": "data/flamingo/00005.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "7df1384a3aef17135424b9f43bc93a463c39af305da98a02e2395bad82c4344a"
+      },
+      {
+        "file": "data/flamingo/00006.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "a3a937293a21b8f27753ea7139d541360e6a53883408517855dcebe15106940d"
+      },
+      {
+        "file": "data/flamingo/00007.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "cfd4e2b255c50850e210e807d59ede9627faa9ea8d793d0a937ce7ceb8faaf3a"
+      }
+    ]
+  },
+  {
+    "task_id": "035_attribute_horsejump-low",
+    "category": "attribute",
+    "sequence": "horsejump-low",
+    "davis_split": "train",
+    "source_prompt": "a rider on a gray horse jumping over an obstacle",
+    "target_prompt": "a rider on a black horse jumping over an obstacle",
+    "edit_zh": "灰马变黑马",
+    "source_focus": "horse",
+    "target_focus": "horse",
+    "config": "config/attribute/035_attribute_horsejump-low.yaml",
+    "source_total_frames": 60,
+    "start_index": 26,
+    "original_frames": [
+      "00026.jpg",
+      "00027.jpg",
+      "00028.jpg",
+      "00029.jpg",
+      "00030.jpg",
+      "00031.jpg",
+      "00032.jpg",
+      "00033.jpg"
+    ],
+    "offset": {
+      "left": 52,
+      "right": 322,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/horsejump-low/00000.jpg",
+        "original_frame": "00026.jpg",
+        "sha256": "b2f3365b126250ddc5bc1e042398f00d90a04ac46406188f7f0164c7b6237e01"
+      },
+      {
+        "file": "data/horsejump-low/00001.jpg",
+        "original_frame": "00027.jpg",
+        "sha256": "09855590d8c339d3096813841611d90ebb5b01442f1b56ace4c1d63ca4c6f8c1"
+      },
+      {
+        "file": "data/horsejump-low/00002.jpg",
+        "original_frame": "00028.jpg",
+        "sha256": "8ed69f4731ee395f506df91264b65da08deacb3f255d059e4cb9f90a505a6e67"
+      },
+      {
+        "file": "data/horsejump-low/00003.jpg",
+        "original_frame": "00029.jpg",
+        "sha256": "ae30b43d288f42dad4fa6e3a9048866fb854f5190ae35d5a09dc04c84824472f"
+      },
+      {
+        "file": "data/horsejump-low/00004.jpg",
+        "original_frame": "00030.jpg",
+        "sha256": "04108410b3964c5cd90a0c7028a66ed2fb442e0a0e7060db0bd5523ce4b882df"
+      },
+      {
+        "file": "data/horsejump-low/00005.jpg",
+        "original_frame": "00031.jpg",
+        "sha256": "6616e4dacf9b9c491f2c0e87860a6fb8738c67e82a9eed89e7694721525e6b48"
+      },
+      {
+        "file": "data/horsejump-low/00006.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "e16e80b0ddbb406f0f9531ab1ca223f5d9ecc848d03216c21f21687574aa10ec"
+      },
+      {
+        "file": "data/horsejump-low/00007.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "0b7c18560a9b7046cd847b5d984568df50162a8e351ddf9f965ba22a5fa4e5e0"
+      }
+    ]
+  },
+  {
+    "task_id": "036_attribute_kid-football",
+    "category": "attribute",
+    "sequence": "kid-football",
+    "davis_split": "train",
+    "source_prompt": "a boy in a yellow shirt playing with a football",
+    "target_prompt": "a boy in a blue shirt playing with a football",
+    "edit_zh": "黄衣变蓝衣",
+    "source_focus": "shirt",
+    "target_focus": "shirt",
+    "config": "config/attribute/036_attribute_kid-football.yaml",
+    "source_total_frames": 68,
+    "start_index": 30,
+    "original_frames": [
+      "00030.jpg",
+      "00031.jpg",
+      "00032.jpg",
+      "00033.jpg",
+      "00034.jpg",
+      "00035.jpg",
+      "00036.jpg",
+      "00037.jpg"
+    ],
+    "offset": {
+      "left": 64,
+      "right": 310,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/kid-football/00000.jpg",
+        "original_frame": "00030.jpg",
+        "sha256": "97935661e0ad828da1e52b16f74870a9a993716d24a97fa4692d3acd5b0b8370"
+      },
+      {
+        "file": "data/kid-football/00001.jpg",
+        "original_frame": "00031.jpg",
+        "sha256": "966389855dae2956b38c9d3498759351d1e7d6d5b915306ce626acc965085773"
+      },
+      {
+        "file": "data/kid-football/00002.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "0442d4acfb19446f27662e79d192f3ef77bb1a349d653f0da5df0de94627b99a"
+      },
+      {
+        "file": "data/kid-football/00003.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "f6db250d7c64355fd550422d59e199690a8f7480208e3210254f1c313dab98ac"
+      },
+      {
+        "file": "data/kid-football/00004.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "e04541aca646d5baec1992fcee1cf14bef9a3374f825ac1a9f67b81001055d2c"
+      },
+      {
+        "file": "data/kid-football/00005.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "fda63584d1e61fc3a3257398147a54b5ad26e7f81eeb6f8f5cbcb4897b7cf3d8"
+      },
+      {
+        "file": "data/kid-football/00006.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "e877f824845dbf46a28567c64698a49dc5ee157f78f96d19be830adcd543656f"
+      },
+      {
+        "file": "data/kid-football/00007.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "96a0f81b6d95f89d53265c9dc2ed01e5bb603f4fed36c24011bbeb1661d78924"
+      }
+    ]
+  },
+  {
+    "task_id": "037_attribute_koala",
+    "category": "attribute",
+    "sequence": "koala",
+    "davis_split": "train",
+    "source_prompt": "a gray koala sitting among leafy branches",
+    "target_prompt": "a golden koala sitting among leafy branches",
+    "edit_zh": "灰色考拉变金色",
+    "source_focus": "koala",
+    "target_focus": "koala",
+    "config": "config/attribute/037_attribute_koala.yaml",
+    "source_total_frames": 100,
+    "start_index": 46,
+    "original_frames": [
+      "00046.jpg",
+      "00047.jpg",
+      "00048.jpg",
+      "00049.jpg",
+      "00050.jpg",
+      "00051.jpg",
+      "00052.jpg",
+      "00053.jpg"
+    ],
+    "offset": {
+      "left": 152,
+      "right": 222,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/koala/00000.jpg",
+        "original_frame": "00046.jpg",
+        "sha256": "880a489de99d25c0530c835f97cc5bc4604c00e7b3d0ace092174212a0b07469"
+      },
+      {
+        "file": "data/koala/00001.jpg",
+        "original_frame": "00047.jpg",
+        "sha256": "d92cc080fbb820f9e862ee715b0c5ad71aa296ef40dac25d03211cd0862a7ead"
+      },
+      {
+        "file": "data/koala/00002.jpg",
+        "original_frame": "00048.jpg",
+        "sha256": "3a2ad6aabdb806c04fd04bb73416206cbf0d91a12199aee8947cb10426053e08"
+      },
+      {
+        "file": "data/koala/00003.jpg",
+        "original_frame": "00049.jpg",
+        "sha256": "02759861b55cf6f0078d8d0c1ea66b3554791a35fffdcc5cebdf6c8f9b725062"
+      },
+      {
+        "file": "data/koala/00004.jpg",
+        "original_frame": "00050.jpg",
+        "sha256": "a2799c8f6f0635cc747f9a857db9b8827115e11a5cc10eb9bbdb2840c47c7088"
+      },
+      {
+        "file": "data/koala/00005.jpg",
+        "original_frame": "00051.jpg",
+        "sha256": "23fc76893a54c7d85765fc172e206c91fa02dd9dbeec5cd7ef38e9b168832aa1"
+      },
+      {
+        "file": "data/koala/00006.jpg",
+        "original_frame": "00052.jpg",
+        "sha256": "6e2468d4a9daa9f92e9ce85d76abdf892552c3a5c1b4df4a332319f01fca665b"
+      },
+      {
+        "file": "data/koala/00007.jpg",
+        "original_frame": "00053.jpg",
+        "sha256": "9ffad35f54102933f434f607484888da01eaf94a5b49b683a53457d64befe5f7"
+      }
+    ]
+  },
+  {
+    "task_id": "038_attribute_longboard",
+    "category": "attribute",
+    "sequence": "longboard",
+    "davis_split": "train",
+    "source_prompt": "a person in a yellow shirt riding a longboard on a road",
+    "target_prompt": "a person in a red shirt riding a longboard on a road",
+    "edit_zh": "黄衣变红衣",
+    "source_focus": "shirt",
+    "target_focus": "shirt",
+    "config": "config/attribute/038_attribute_longboard.yaml",
+    "source_total_frames": 52,
+    "start_index": 22,
+    "original_frames": [
+      "00022.jpg",
+      "00023.jpg",
+      "00024.jpg",
+      "00025.jpg",
+      "00026.jpg",
+      "00027.jpg",
+      "00028.jpg",
+      "00029.jpg"
+    ],
+    "offset": {
+      "left": 74,
+      "right": 300,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/longboard/00000.jpg",
+        "original_frame": "00022.jpg",
+        "sha256": "b0d7555ee379d94b001a6a8377dfd4d1e78313d2876b7280871346ee0daf38ed"
+      },
+      {
+        "file": "data/longboard/00001.jpg",
+        "original_frame": "00023.jpg",
+        "sha256": "fccb7779b639914d528390928cb3798e888c6643e7cfffce5e23ab623c2d10f6"
+      },
+      {
+        "file": "data/longboard/00002.jpg",
+        "original_frame": "00024.jpg",
+        "sha256": "bbe3fbeadb05ff893e5496496fede65a81f806ad6829a06a210b349d9adb63d6"
+      },
+      {
+        "file": "data/longboard/00003.jpg",
+        "original_frame": "00025.jpg",
+        "sha256": "81ed3653da3f376de56cd92fe0eaa17a26b2c040f18dd57f8bd01d7128da6cca"
+      },
+      {
+        "file": "data/longboard/00004.jpg",
+        "original_frame": "00026.jpg",
+        "sha256": "4d08c5de75cfd7e3103d8e3f71fc85e5d5ffcd2a85f0b0200195eb2961169a70"
+      },
+      {
+        "file": "data/longboard/00005.jpg",
+        "original_frame": "00027.jpg",
+        "sha256": "34193b8c173d0db0d7868621d35747b50ece07d23f5dae0dc13cf56e95f403f8"
+      },
+      {
+        "file": "data/longboard/00006.jpg",
+        "original_frame": "00028.jpg",
+        "sha256": "ea839c32fb963ddbab107ca67e8d417f7502fd9b7bf6c03cc6884d127b8c7c5d"
+      },
+      {
+        "file": "data/longboard/00007.jpg",
+        "original_frame": "00029.jpg",
+        "sha256": "64b88c00ce116bb69d74f2daa9673402d8bf0be8bf26f7fbf502915fa5edf222"
+      }
+    ]
+  },
+  {
+    "task_id": "039_attribute_night-race",
+    "category": "attribute",
+    "sequence": "night-race",
+    "davis_split": "train",
+    "source_prompt": "a racing car driving inside a dark tunnel",
+    "target_prompt": "a golden racing car driving inside a dark tunnel",
+    "edit_zh": "赛车改为金色",
+    "source_focus": "car",
+    "target_focus": "car",
+    "config": "config/attribute/039_attribute_night-race.yaml",
+    "source_total_frames": 46,
+    "start_index": 19,
+    "original_frames": [
+      "00019.jpg",
+      "00020.jpg",
+      "00021.jpg",
+      "00022.jpg",
+      "00023.jpg",
+      "00024.jpg",
+      "00025.jpg",
+      "00026.jpg"
+    ],
+    "offset": {
+      "left": 160,
+      "right": 214,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/night-race/00000.jpg",
+        "original_frame": "00019.jpg",
+        "sha256": "a686ee7bd4d4e92d36c5ad911a7a1d7ac15cf423c8c21191193c44437a4a67f9"
+      },
+      {
+        "file": "data/night-race/00001.jpg",
+        "original_frame": "00020.jpg",
+        "sha256": "1f02ff91f0a3c3ad45191f3cd99d5fcf1e0b73794a8e3d933007e76f6800b79d"
+      },
+      {
+        "file": "data/night-race/00002.jpg",
+        "original_frame": "00021.jpg",
+        "sha256": "8562e703ef3e5c6c432967caadd7bad5d4f3401c9b8a0abc598049ba484b3766"
+      },
+      {
+        "file": "data/night-race/00003.jpg",
+        "original_frame": "00022.jpg",
+        "sha256": "e8e45845bed92a58df2db9fe0d29c4895fbd853734a399a73b3abd264babfe99"
+      },
+      {
+        "file": "data/night-race/00004.jpg",
+        "original_frame": "00023.jpg",
+        "sha256": "4b4fedc1e249cf4decca6da353c6e361f541f0a3a99deb98f9baaff121e19234"
+      },
+      {
+        "file": "data/night-race/00005.jpg",
+        "original_frame": "00024.jpg",
+        "sha256": "ca1c1698278bdeec43e7966bcd212126084feb6198ac5e452e88e87d609ea212"
+      },
+      {
+        "file": "data/night-race/00006.jpg",
+        "original_frame": "00025.jpg",
+        "sha256": "4734987ca8f8803d6e927c8b79a21e2f2ac37456b8820411b044c6b0380fbb05"
+      },
+      {
+        "file": "data/night-race/00007.jpg",
+        "original_frame": "00026.jpg",
+        "sha256": "faf3f88e077deed380b5d869bfdc6b0669230905442a8c933200cebfda384b72"
+      }
+    ]
+  },
+  {
+    "task_id": "040_attribute_scooter-gray",
+    "category": "attribute",
+    "sequence": "scooter-gray",
+    "davis_split": "train",
+    "source_prompt": "a person riding a gray scooter on a city street",
+    "target_prompt": "a person riding a red scooter on a city street",
+    "edit_zh": "灰色踏板车变红色",
+    "source_focus": "scooter",
+    "target_focus": "scooter",
+    "config": "config/attribute/040_attribute_scooter-gray.yaml",
+    "source_total_frames": 75,
+    "start_index": 33,
+    "original_frames": [
+      "00033.jpg",
+      "00034.jpg",
+      "00035.jpg",
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg"
+    ],
+    "offset": {
+      "left": 286,
+      "right": 88,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/scooter-gray/00000.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "eb687abd30c9cbb0533abe8ef0ef63da2c8d89edc9c4fc3998094edf4756599c"
+      },
+      {
+        "file": "data/scooter-gray/00001.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "2ae06513105b312fe3f196aac2032adaa64809c67385db7337ce3a135075a63f"
+      },
+      {
+        "file": "data/scooter-gray/00002.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "f24ac9f9222e37ff50c470171cc615cfd8b0654917f1911af899eda73ad96d00"
+      },
+      {
+        "file": "data/scooter-gray/00003.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "2cbeffae8ffa5678d2e46f11cc1a7326595424370ea1ffd53cee10d7ff1459ec"
+      },
+      {
+        "file": "data/scooter-gray/00004.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "cd06694d8608ce9f4cca7fa91859b05d6050158635a5ffb2c0f9b5746f077527"
+      },
+      {
+        "file": "data/scooter-gray/00005.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "65a6f220ab42842b77b00ff96acdf7e37ee6b6b435b17d99f5dd14d180f5cc17"
+      },
+      {
+        "file": "data/scooter-gray/00006.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "1e3cf3547b0316ba765970d1587467f5575c54e59a9780658cf9c2a9d548d306"
+      },
+      {
+        "file": "data/scooter-gray/00007.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "d75938ed2be61f62b20e7afdd7c142e692b1b63c82307fc89d958d0bbff4a3c1"
+      }
+    ]
+  },
+  {
+    "task_id": "041_attribute_sheep",
+    "category": "attribute",
+    "sequence": "sheep",
+    "davis_split": "train",
+    "source_prompt": "sheep standing on grass under a tree",
+    "target_prompt": "pink sheep standing on grass under a tree",
+    "edit_zh": "绵羊改为粉色",
+    "source_focus": "sheep",
+    "target_focus": "sheep",
+    "config": "config/attribute/041_attribute_sheep.yaml",
+    "source_total_frames": 68,
+    "start_index": 30,
+    "original_frames": [
+      "00030.jpg",
+      "00031.jpg",
+      "00032.jpg",
+      "00033.jpg",
+      "00034.jpg",
+      "00035.jpg",
+      "00036.jpg",
+      "00037.jpg"
+    ],
+    "offset": {
+      "left": 136,
+      "right": 238,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/sheep/00000.jpg",
+        "original_frame": "00030.jpg",
+        "sha256": "779638ca7a34914c1b2ab29bf14001f1232a031e2c2a616e9105a7406725f3f1"
+      },
+      {
+        "file": "data/sheep/00001.jpg",
+        "original_frame": "00031.jpg",
+        "sha256": "d7cdd055088c9c0e5d13209e76b43b0c1d9ae809990fad7c9b95cb34d32ae5e6"
+      },
+      {
+        "file": "data/sheep/00002.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "89e9ed7246c7d7b82c4a1d694f95e9fdce2b0bc24f6ba7959079eaf1466947c5"
+      },
+      {
+        "file": "data/sheep/00003.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "d2813424b05e056819887df3d05a16290f319e647252824406002fb383fd3557"
+      },
+      {
+        "file": "data/sheep/00004.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "bcb4abfa81b0bfb5a03404f17d68fdafe7ae03b478f79d6685a1f576494fa583"
+      },
+      {
+        "file": "data/sheep/00005.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "43b971e2375c8930aa3e4874c8021db42fba60f41cb0a847739b360246b32e0d"
+      },
+      {
+        "file": "data/sheep/00006.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "20c51237412f2b4b2d64d7f432b5d054474af5485667e7de350d428d314aaaa9"
+      },
+      {
+        "file": "data/sheep/00007.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "66bdac8f9e01b77d91e2f88ac7d38ff768d583421df537c186bda57ec6f58f25"
+      }
+    ]
+  },
+  {
+    "task_id": "042_attribute_stroller",
+    "category": "attribute",
+    "sequence": "stroller",
+    "davis_split": "train",
+    "source_prompt": "a woman pushing a blue stroller along a sidewalk",
+    "target_prompt": "a woman pushing a red stroller along a sidewalk",
+    "edit_zh": "蓝色婴儿车变红色",
+    "source_focus": "stroller",
+    "target_focus": "stroller",
+    "config": "config/attribute/042_attribute_stroller.yaml",
+    "source_total_frames": 91,
+    "start_index": 41,
+    "original_frames": [
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg",
+      "00044.jpg",
+      "00045.jpg",
+      "00046.jpg",
+      "00047.jpg",
+      "00048.jpg"
+    ],
+    "offset": {
+      "left": 149,
+      "right": 225,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/stroller/00000.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "79cee0f8d368ae55d9e10c7d7fb2eb0feaf94e4862174ba33d7e94781a754913"
+      },
+      {
+        "file": "data/stroller/00001.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "cc0f64e239d86430907424cc3f55ecab13a834edf4603cc82dd99264d93b05f1"
+      },
+      {
+        "file": "data/stroller/00002.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "fc6034b5a8940ac1c3ec7728e27d8d4c9cbc703bf70a05ef33dd302835572a23"
+      },
+      {
+        "file": "data/stroller/00003.jpg",
+        "original_frame": "00044.jpg",
+        "sha256": "b5ec447204ddd6dcfb14037ebaf32ae7ec7416509733504491b984a8b91a1b20"
+      },
+      {
+        "file": "data/stroller/00004.jpg",
+        "original_frame": "00045.jpg",
+        "sha256": "360274161d25ccec6e64ee31274bc3992268c8e9e1c57f8fd3c8a28a259c2c1d"
+      },
+      {
+        "file": "data/stroller/00005.jpg",
+        "original_frame": "00046.jpg",
+        "sha256": "51e91e9c2ec3f34535c0bf250505a5216e62efaa63de9a48f78a8e06751eb87e"
+      },
+      {
+        "file": "data/stroller/00006.jpg",
+        "original_frame": "00047.jpg",
+        "sha256": "90f9345ffe654644a93a09299db8e149b1b6247b70d7739f84599905dab223bf"
+      },
+      {
+        "file": "data/stroller/00007.jpg",
+        "original_frame": "00048.jpg",
+        "sha256": "0eef2a6401f58ed4297beec1502b4300fb288aea6bca0d3a110326ad60998792"
+      }
+    ]
+  },
+  {
+    "task_id": "043_attribute_tennis",
+    "category": "attribute",
+    "sequence": "tennis",
+    "davis_split": "train",
+    "source_prompt": "a tennis player wearing a white shirt on a clay court",
+    "target_prompt": "a tennis player wearing a green shirt on a clay court",
+    "edit_zh": "白色球衣变绿色",
+    "source_focus": "shirt",
+    "target_focus": "shirt",
+    "config": "config/attribute/043_attribute_tennis.yaml",
+    "source_total_frames": 70,
+    "start_index": 31,
+    "original_frames": [
+      "00031.jpg",
+      "00032.jpg",
+      "00033.jpg",
+      "00034.jpg",
+      "00035.jpg",
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg"
+    ],
+    "offset": {
+      "left": 13,
+      "right": 361,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/tennis/00000.jpg",
+        "original_frame": "00031.jpg",
+        "sha256": "fd2efc6069edbc8bcef560973afb147a21f10d20d5c73cded3a54bc3644dc649"
+      },
+      {
+        "file": "data/tennis/00001.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "fd6f4612214fe21b9b7916b1dc0697c2726a18fbbd864c26f8241eeb1f67b27a"
+      },
+      {
+        "file": "data/tennis/00002.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "0ccbe1240b11e1d7314b7e220bc7bf5ee270f7998b0d48c56701f5b79ea8d22a"
+      },
+      {
+        "file": "data/tennis/00003.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "58ed330121b8c34292f6ef5a4ef3f7c6a198342625d7a2ad87a97cf53809c6d2"
+      },
+      {
+        "file": "data/tennis/00004.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "bd9946a410d64d1625a637579fecdc94e9e6c33e2c17d3572c03f716fa75d33e"
+      },
+      {
+        "file": "data/tennis/00005.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "867c0be7455dfffc1a739871ac670ba5e0a8244ce9d85e5dab2013946cbe2e43"
+      },
+      {
+        "file": "data/tennis/00006.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "616d29fca98dc22fee0468a0f7d23f134cb844c137eeae14be627d55a030de15"
+      },
+      {
+        "file": "data/tennis/00007.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "e2b39d30c262f9cd45a2ef20ecd7f04b5bc76c1145cdb717ffa55709b722cd61"
+      }
+    ]
+  },
+  {
+    "task_id": "044_attribute_car-roundabout",
+    "category": "attribute",
+    "sequence": "car-roundabout",
+    "davis_split": "val",
+    "source_prompt": "a gray car driving on a street beside stone buildings",
+    "target_prompt": "a yellow car driving on a street beside stone buildings",
+    "edit_zh": "灰车变黄车",
+    "source_focus": "car",
+    "target_focus": "car",
+    "config": "config/attribute/044_attribute_car-roundabout.yaml",
+    "source_total_frames": 75,
+    "start_index": 33,
+    "original_frames": [
+      "00033.jpg",
+      "00034.jpg",
+      "00035.jpg",
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg"
+    ],
+    "offset": {
+      "left": 190,
+      "right": 184,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/car-roundabout/00000.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "9ff13980519b5537353ed7458fa08dfd1c28c2228c91cabc74d6f7851f850261"
+      },
+      {
+        "file": "data/car-roundabout/00001.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "0acaa5106447ba2fdd207f762872b96b827295539332065a72e13064a0812a71"
+      },
+      {
+        "file": "data/car-roundabout/00002.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "8c0420381407fc9cae11a9a26a449d56209d3c6af3bf0bbf53adb58ec8d2aa3e"
+      },
+      {
+        "file": "data/car-roundabout/00003.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "d809d04722c522f9d95ff12bed8ea6a46de4aaec76aec10ddce3dbc139209da4"
+      },
+      {
+        "file": "data/car-roundabout/00004.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "06bffc7bcb213878a4629a6bd9b62e29d0d33a63a42755debc0316b7561760b0"
+      },
+      {
+        "file": "data/car-roundabout/00005.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "f2b62f3580ea2ae768e04d34e08ae28b120b7f0a09fb80a7e6876d7bb8d95955"
+      },
+      {
+        "file": "data/car-roundabout/00006.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "e3568b66890e7b5fcd01fca81f8285783cf3f731ac485a24f2b8890b7f2b2140"
+      },
+      {
+        "file": "data/car-roundabout/00007.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "49169b9c2804f4f205d3c82274484f9e9fc0674f34f9a324b61315a4047a3c49"
+      }
+    ]
+  },
+  {
+    "task_id": "045_attribute_lab-coat",
+    "category": "attribute",
+    "sequence": "lab-coat",
+    "davis_split": "val",
+    "source_prompt": "people wearing white coats standing on grass",
+    "target_prompt": "people wearing blue coats standing on grass",
+    "edit_zh": "白色外套变蓝色",
+    "source_focus": "coats",
+    "target_focus": "coats",
+    "config": "config/attribute/045_attribute_lab-coat.yaml",
+    "source_total_frames": 47,
+    "start_index": 19,
+    "original_frames": [
+      "00019.jpg",
+      "00020.jpg",
+      "00021.jpg",
+      "00022.jpg",
+      "00023.jpg",
+      "00024.jpg",
+      "00025.jpg",
+      "00026.jpg"
+    ],
+    "offset": {
+      "left": 186,
+      "right": 188,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/lab-coat/00000.jpg",
+        "original_frame": "00019.jpg",
+        "sha256": "2c38c83360eaebc08dbf4d033ce48d144c91d6674222951369b5bbdb05086c11"
+      },
+      {
+        "file": "data/lab-coat/00001.jpg",
+        "original_frame": "00020.jpg",
+        "sha256": "83656c5051a4b74fdddbb0d3d2df21f451353ce95f4a55606bcaca819a58e179"
+      },
+      {
+        "file": "data/lab-coat/00002.jpg",
+        "original_frame": "00021.jpg",
+        "sha256": "d5cd5727e6989077086254bbba82ad76d84dea691d5eb4c08b35f44cc6f6dde3"
+      },
+      {
+        "file": "data/lab-coat/00003.jpg",
+        "original_frame": "00022.jpg",
+        "sha256": "51f93a665b26c64ffae52269f199bd66861d0ab3ed83230e14895911c93aab84"
+      },
+      {
+        "file": "data/lab-coat/00004.jpg",
+        "original_frame": "00023.jpg",
+        "sha256": "c384b52ac32787665b4f94144cc3dfa60bad175cd04d2be5c166f7019eb0ffa1"
+      },
+      {
+        "file": "data/lab-coat/00005.jpg",
+        "original_frame": "00024.jpg",
+        "sha256": "df9de2b998da78e9d1f25c5053078a0234b1eb9c431ddb0f86e02e32c9443098"
+      },
+      {
+        "file": "data/lab-coat/00006.jpg",
+        "original_frame": "00025.jpg",
+        "sha256": "2215e75f0d7abb691f36b1ac498b217bbbd55bb216b08a58040f8c502a246096"
+      },
+      {
+        "file": "data/lab-coat/00007.jpg",
+        "original_frame": "00026.jpg",
+        "sha256": "0af87336eb35917c01617ff5fe4a4d89dbb519ff4875d6aef8312cb2fc8278ab"
+      }
+    ]
+  },
+  {
+    "task_id": "046_background_hike",
+    "category": "background",
+    "sequence": "hike",
+    "davis_split": "train",
+    "source_prompt": "a hiker walking along a path with rocky mountains in the background",
+    "target_prompt": "a hiker walking along a path with snowy mountains in the background",
+    "edit_zh": "岩石山景变雪山",
+    "source_focus": "mountains",
+    "target_focus": "mountains",
+    "config": "config/background/046_background_hike.yaml",
+    "source_total_frames": 80,
+    "start_index": 36,
+    "original_frames": [
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg"
+    ],
+    "offset": {
+      "left": 260,
+      "right": 114,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/hike/00000.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "1f996699fbe964cf4fd85183a904e90cb87958e3fe66edc7667d00a7b852b6d3"
+      },
+      {
+        "file": "data/hike/00001.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "7ddabe3796ad5d90ef81cd3c0e9257031519005a4a4bf014bcd75741a41c1796"
+      },
+      {
+        "file": "data/hike/00002.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "eb2159fbe39e3912d64eac8c5eeba54ffe7423f602bddf0130e52d6e6774fd9b"
+      },
+      {
+        "file": "data/hike/00003.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "0b71372d79d1a0387e70543c0f563e46bea4ac8cfc87575343e094b6ec4d680c"
+      },
+      {
+        "file": "data/hike/00004.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "aac6370d33e4b51e0dcd5f83f5835ac9ed41bbfb002bd81da166d22d110f9aa7"
+      },
+      {
+        "file": "data/hike/00005.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "8a64d995636452d48dda71381df17506969f17c0047a41256600c50fd386d419"
+      },
+      {
+        "file": "data/hike/00006.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "aa81bd61c3d1ba57bee528316a338a578eab2bc31299e500e0b0d2875f603e93"
+      },
+      {
+        "file": "data/hike/00007.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "b171ef7730d1c4ad59d49657fbd8eb4ed9ecc03856194dd258208569bd35991c"
+      }
+    ]
+  },
+  {
+    "task_id": "047_background_lucia",
+    "category": "background",
+    "sequence": "lucia",
+    "davis_split": "train",
+    "source_prompt": "a woman walking on a path in a green park",
+    "target_prompt": "a woman walking on a path in an autumn park",
+    "edit_zh": "绿地公园变秋日公园",
+    "source_focus": "park",
+    "target_focus": "park",
+    "config": "config/background/047_background_lucia.yaml",
+    "source_total_frames": 70,
+    "start_index": 31,
+    "original_frames": [
+      "00031.jpg",
+      "00032.jpg",
+      "00033.jpg",
+      "00034.jpg",
+      "00035.jpg",
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg"
+    ],
+    "offset": {
+      "left": 99,
+      "right": 275,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/lucia/00000.jpg",
+        "original_frame": "00031.jpg",
+        "sha256": "d1a8e4b624f4cb445b5bb5177939a5ec8890c1fac5dc7a4b880ae90bdfe06efd"
+      },
+      {
+        "file": "data/lucia/00001.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "95c05e73ba86b7eeee1b0e8e94cc4d6c895f302628e9aa97ee565444b93763b2"
+      },
+      {
+        "file": "data/lucia/00002.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "a6ba455720a510f423be03dd5be1955d171bc6a85f8904ddaec4cd153dc6f1b6"
+      },
+      {
+        "file": "data/lucia/00003.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "1c6fb1feb6df3033fa559e232927ceeb9fce78db36b0a2b735df8204d9f85f52"
+      },
+      {
+        "file": "data/lucia/00004.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "fcb0b66efafa10a292863f2a38c5990c00d1e099177842fa6f682ec13612b52c"
+      },
+      {
+        "file": "data/lucia/00005.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "43704395f95f7a38ab5d110dddbb95d4a091ec57e91e184bbae5370ad3cd6bb4"
+      },
+      {
+        "file": "data/lucia/00006.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "a1ab97341d5fa5f239266df5b1a9ee885fa57e1fed35471e9a50d298e26d299d"
+      },
+      {
+        "file": "data/lucia/00007.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "37be597784dcef01243861fbe40afa3ec9330473266c691cb44c46948590eebe"
+      }
+    ]
+  },
+  {
+    "task_id": "048_background_motorbike",
+    "category": "background",
+    "sequence": "motorbike",
+    "davis_split": "train",
+    "source_prompt": "a person riding a motorcycle on a road with a forest in the background",
+    "target_prompt": "a person riding a motorcycle on a road with a desert in the background",
+    "edit_zh": "森林背景变沙漠",
+    "source_focus": "forest",
+    "target_focus": "desert",
+    "config": "config/background/048_background_motorbike.yaml",
+    "source_total_frames": 43,
+    "start_index": 17,
+    "original_frames": [
+      "00017.jpg",
+      "00018.jpg",
+      "00019.jpg",
+      "00020.jpg",
+      "00021.jpg",
+      "00022.jpg",
+      "00023.jpg",
+      "00024.jpg"
+    ],
+    "offset": {
+      "left": 132,
+      "right": 242,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/motorbike/00000.jpg",
+        "original_frame": "00017.jpg",
+        "sha256": "7152071ee48dea8b2ddfd37ae5a4066cbe9f757760a946a0ac31bc13263308ea"
+      },
+      {
+        "file": "data/motorbike/00001.jpg",
+        "original_frame": "00018.jpg",
+        "sha256": "9a17b95b0a0632adc59cd972bf1f9e2d28a272d64a9269afb2b7fe2a201444fb"
+      },
+      {
+        "file": "data/motorbike/00002.jpg",
+        "original_frame": "00019.jpg",
+        "sha256": "ae76ed75aec7dbcaeb898824eabd30e5e3105dbe19ac5617e7ef9565f9d42c0c"
+      },
+      {
+        "file": "data/motorbike/00003.jpg",
+        "original_frame": "00020.jpg",
+        "sha256": "b1720a7a2b1a2f0888e8c04d224928b3c20fe9cce250c6824ac754aef1f932d8"
+      },
+      {
+        "file": "data/motorbike/00004.jpg",
+        "original_frame": "00021.jpg",
+        "sha256": "23a1cbef5199b01c751fd6e65a89bec9ebe158e357430d10accb9038202a998c"
+      },
+      {
+        "file": "data/motorbike/00005.jpg",
+        "original_frame": "00022.jpg",
+        "sha256": "1f6ce6454b29259c86711714ebfe25c2f25c40bda1cbc8af293be2889c475544"
+      },
+      {
+        "file": "data/motorbike/00006.jpg",
+        "original_frame": "00023.jpg",
+        "sha256": "9f856d263d68091a0c15cc47aab367336020e6e0d38c25488220722b4676db8b"
+      },
+      {
+        "file": "data/motorbike/00007.jpg",
+        "original_frame": "00024.jpg",
+        "sha256": "727d888178f728f7259061cd13ef58db54489d6e5a1840eb1477d775ab15112f"
+      }
+    ]
+  },
+  {
+    "task_id": "049_background_paragliding",
+    "category": "background",
+    "sequence": "paragliding",
+    "davis_split": "train",
+    "source_prompt": "a paraglider flying above a green valley",
+    "target_prompt": "a paraglider flying above a snowy valley",
+    "edit_zh": "绿色山谷变雪谷",
+    "source_focus": "valley",
+    "target_focus": "valley",
+    "config": "config/background/049_background_paragliding.yaml",
+    "source_total_frames": 70,
+    "start_index": 31,
+    "original_frames": [
+      "00031.jpg",
+      "00032.jpg",
+      "00033.jpg",
+      "00034.jpg",
+      "00035.jpg",
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg"
+    ],
+    "offset": {
+      "left": 299,
+      "right": 75,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/paragliding/00000.jpg",
+        "original_frame": "00031.jpg",
+        "sha256": "924146422b5e31ecbd9a52f84df07acdb6821fe75643ae550f7525cdbe4c0e37"
+      },
+      {
+        "file": "data/paragliding/00001.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "4c127156bca061dd5a3b4a5a019f96ff6fe8c034ae027c688acb33e42533f5e1"
+      },
+      {
+        "file": "data/paragliding/00002.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "21455ad37e9eaa14affea0a3fb75cecc8867f1442031184f442a472e2636c1d4"
+      },
+      {
+        "file": "data/paragliding/00003.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "a36a46d5ab31b99c27dde877215dfe52cc972b07cc43f98dc9292b2ce1903430"
+      },
+      {
+        "file": "data/paragliding/00004.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "b221208f05dfd05a16e9607a090bcccc14e32810d0d23eb7a6d603b7e36f3ced"
+      },
+      {
+        "file": "data/paragliding/00005.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "5b588a2b2a79c38eabe17e29a6f0e735459c1a4ec76d1a29b4fcfe2c1652fe13"
+      },
+      {
+        "file": "data/paragliding/00006.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "79fdfcdf9f51a6653c0eb281de1002c2dd02b1dd2a4ce63836a8fbdff55c009c"
+      },
+      {
+        "file": "data/paragliding/00007.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "7d540ec52e85cf182d068a8146efec05c9e00985e83d21d08da424ff05a6cda3"
+      }
+    ]
+  },
+  {
+    "task_id": "050_background_swing",
+    "category": "background",
+    "sequence": "swing",
+    "davis_split": "train",
+    "source_prompt": "a woman swinging on a swing in a grassy playground",
+    "target_prompt": "a woman swinging on a swing in a snowy playground",
+    "edit_zh": "草地游乐场变雪地游乐场",
+    "source_focus": "playground",
+    "target_focus": "playground",
+    "config": "config/background/050_background_swing.yaml",
+    "source_total_frames": 60,
+    "start_index": 26,
+    "original_frames": [
+      "00026.jpg",
+      "00027.jpg",
+      "00028.jpg",
+      "00029.jpg",
+      "00030.jpg",
+      "00031.jpg",
+      "00032.jpg",
+      "00033.jpg"
+    ],
+    "offset": {
+      "left": 210,
+      "right": 164,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/swing/00000.jpg",
+        "original_frame": "00026.jpg",
+        "sha256": "e1ec67611177890a72417ac2793a4bb5086ca467ee3ac44857d9dce58131eb50"
+      },
+      {
+        "file": "data/swing/00001.jpg",
+        "original_frame": "00027.jpg",
+        "sha256": "e0327da6f7111dfcf891a3893a2cdc5ff11a74b8139ae7765477c2b3899ec86a"
+      },
+      {
+        "file": "data/swing/00002.jpg",
+        "original_frame": "00028.jpg",
+        "sha256": "e2c4d6f026d75b78d7b6c07da3aa8b4918a4239eb4cb7674e7e7d256046af199"
+      },
+      {
+        "file": "data/swing/00003.jpg",
+        "original_frame": "00029.jpg",
+        "sha256": "fb17e45ef685d427966812d7a23f0038e07dcdc09791d1941bfc0a2e968b440c"
+      },
+      {
+        "file": "data/swing/00004.jpg",
+        "original_frame": "00030.jpg",
+        "sha256": "bfeaa167502b56363d2102ae4b0be5242fd007286f252f222c73548f1e1ea243"
+      },
+      {
+        "file": "data/swing/00005.jpg",
+        "original_frame": "00031.jpg",
+        "sha256": "34a2c91770d6815d89806b9f70131ac7e5bc052dba65e379d3b508deb7c176e9"
+      },
+      {
+        "file": "data/swing/00006.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "1264e7055f7d0127b2f1d99f6d85fc43c23814dbe6cd8462425da1aab12ac231"
+      },
+      {
+        "file": "data/swing/00007.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "be3981fc27fd1be0207d5789e3343a104ddc28f8f0795913aa2f11c4473d8744"
+      }
+    ]
+  },
+  {
+    "task_id": "051_background_bmx-trees",
+    "category": "background",
+    "sequence": "bmx-trees",
+    "davis_split": "val",
+    "source_prompt": "a cyclist riding a bicycle beside a wall with graffiti",
+    "target_prompt": "a cyclist riding a bicycle beside a wall with flowers",
+    "edit_zh": "涂鸦墙变花墙",
+    "source_focus": "wall",
+    "target_focus": "wall",
+    "config": "config/background/051_background_bmx-trees.yaml",
+    "source_total_frames": 80,
+    "start_index": 36,
+    "original_frames": [
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg",
+      "00040.jpg",
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg"
+    ],
+    "offset": {
+      "left": 84,
+      "right": 290,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/bmx-trees/00000.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "66a84ec161bc1022b54f56737a4d8868db65e56e56bcd127e95770072689b66b"
+      },
+      {
+        "file": "data/bmx-trees/00001.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "174fcecbfd0329f8f128f7e9cdb57fede4094c0da3f949ccb2ae1da53e140d18"
+      },
+      {
+        "file": "data/bmx-trees/00002.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "3d8d02c3aad4b925b8126bd8226055d46e13440f0dcc9ad55e9bf1ac6cad7e52"
+      },
+      {
+        "file": "data/bmx-trees/00003.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "d0a8a7a36b7a842e437b2903b1373ad9717c546a944b930346621bcfa7c3d936"
+      },
+      {
+        "file": "data/bmx-trees/00004.jpg",
+        "original_frame": "00040.jpg",
+        "sha256": "814c01166f26aaaa71719bf78ba991a073692d968d200b544ce3029f5f650d23"
+      },
+      {
+        "file": "data/bmx-trees/00005.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "310544e4ab8d752409e664fd4bc39c5191ac08c780af8be2ae5029206a67d749"
+      },
+      {
+        "file": "data/bmx-trees/00006.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "06704c28f0297a8ce15b5b2bd60a36fdc93dd145e5ca573c2e02b128f709d12a"
+      },
+      {
+        "file": "data/bmx-trees/00007.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "1339c39c997338a87fe496b4140bc1b90744a4afa6cb1a3399ba145e646fc812"
+      }
+    ]
+  },
+  {
+    "task_id": "052_background_dogs-jump",
+    "category": "background",
+    "sequence": "dogs-jump",
+    "davis_split": "val",
+    "source_prompt": "a person and dogs on grass beneath a cloudy sky",
+    "target_prompt": "a person and dogs on grass beneath a sunset sky",
+    "edit_zh": "阴云天空变日落天空",
+    "source_focus": "sky",
+    "target_focus": "sky",
+    "config": "config/background/052_background_dogs-jump.yaml",
+    "source_total_frames": 66,
+    "start_index": 29,
+    "original_frames": [
+      "00029.jpg",
+      "00030.jpg",
+      "00031.jpg",
+      "00032.jpg",
+      "00033.jpg",
+      "00034.jpg",
+      "00035.jpg",
+      "00036.jpg"
+    ],
+    "offset": {
+      "left": 115,
+      "right": 259,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/dogs-jump/00000.jpg",
+        "original_frame": "00029.jpg",
+        "sha256": "b2759f9ae820752e319c97cc53af09321c3a62945c7f3add75a84e9169843c4a"
+      },
+      {
+        "file": "data/dogs-jump/00001.jpg",
+        "original_frame": "00030.jpg",
+        "sha256": "616001d858c9af920b335184c288ff773324faad00ab9dc66851150d562c46cb"
+      },
+      {
+        "file": "data/dogs-jump/00002.jpg",
+        "original_frame": "00031.jpg",
+        "sha256": "918790cac93c2241c6425fde2274917a8510a8c4f5898f7b517ab14e75d39396"
+      },
+      {
+        "file": "data/dogs-jump/00003.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "77c1ed98e048b02c6754b1e8ee57860720d0fa406ceb6f6b622c4f8c713357d7"
+      },
+      {
+        "file": "data/dogs-jump/00004.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "36c4e7ce6e5379984d389228be151394bb514140fddd4580b1dee7b31c70c477"
+      },
+      {
+        "file": "data/dogs-jump/00005.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "c1a8c313d5c6da8eaff2290091e03ec8b2d063ae9c5f4d8bc62e8978ea95040f"
+      },
+      {
+        "file": "data/dogs-jump/00006.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "5d36405ee5681e7d01815569b6e916d2608c862dc7535e2bd01a260c751bca2e"
+      },
+      {
+        "file": "data/dogs-jump/00007.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "d0e4985e4d595f263051365ab8ff48a909ca7912c040886ce492992f9e1ee6b5"
+      }
+    ]
+  },
+  {
+    "task_id": "053_background_horsejump-high",
+    "category": "background",
+    "sequence": "horsejump-high",
+    "davis_split": "val",
+    "source_prompt": "a rider on a horse jumping over an obstacle beneath a blue sky",
+    "target_prompt": "a rider on a horse jumping over an obstacle beneath a sunset sky",
+    "edit_zh": "蓝天变日落天空",
+    "source_focus": "sky",
+    "target_focus": "sky",
+    "config": "config/background/053_background_horsejump-high.yaml",
+    "source_total_frames": 50,
+    "start_index": 21,
+    "original_frames": [
+      "00021.jpg",
+      "00022.jpg",
+      "00023.jpg",
+      "00024.jpg",
+      "00025.jpg",
+      "00026.jpg",
+      "00027.jpg",
+      "00028.jpg"
+    ],
+    "offset": {
+      "left": 95,
+      "right": 279,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/horsejump-high/00000.jpg",
+        "original_frame": "00021.jpg",
+        "sha256": "dc12a54c5c1a66a03f47248bd27b773334c017904f5e0b129447dc189dc62c24"
+      },
+      {
+        "file": "data/horsejump-high/00001.jpg",
+        "original_frame": "00022.jpg",
+        "sha256": "014380bf6688057c7758d0ad4d919d2ba9f4d69c0623bc697ea0674afaa04c48"
+      },
+      {
+        "file": "data/horsejump-high/00002.jpg",
+        "original_frame": "00023.jpg",
+        "sha256": "33a857e8c54efb8e346cfdfa59f8f6a5fc6ced4e2c87f0b7399ab680f559ecc7"
+      },
+      {
+        "file": "data/horsejump-high/00003.jpg",
+        "original_frame": "00024.jpg",
+        "sha256": "79f864868fbe3da9113f2128fd73c706a4a4e2a8533b01615de681e6fec818ca"
+      },
+      {
+        "file": "data/horsejump-high/00004.jpg",
+        "original_frame": "00025.jpg",
+        "sha256": "8c302bf03a29a4c8890e2aad1bfc4337c16fffa7ef95cc2027bf3ee74cb72f03"
+      },
+      {
+        "file": "data/horsejump-high/00005.jpg",
+        "original_frame": "00026.jpg",
+        "sha256": "cd65dd68c53760eb982094dae0e132ef733368841bfc1f05b8ebf1d6ed791d2f"
+      },
+      {
+        "file": "data/horsejump-high/00006.jpg",
+        "original_frame": "00027.jpg",
+        "sha256": "6e21e9ca706126e7c6c01522b91f4ca8442a795b454cf7a7d5a57b5e0f19274e"
+      },
+      {
+        "file": "data/horsejump-high/00007.jpg",
+        "original_frame": "00028.jpg",
+        "sha256": "08a750240bba1851cd78192b8824f370c7daf10fab182cc3c508badf733860e2"
+      }
+    ]
+  },
+  {
+    "task_id": "054_background_kite-surf",
+    "category": "background",
+    "sequence": "kite-surf",
+    "davis_split": "val",
+    "source_prompt": "a person kitesurfing on the sea with a coastline in the background",
+    "target_prompt": "a person kitesurfing on the sea with snowy mountains in the background",
+    "edit_zh": "海岸背景变雪山",
+    "source_focus": "coastline",
+    "target_focus": "mountains",
+    "config": "config/background/054_background_kite-surf.yaml",
+    "source_total_frames": 50,
+    "start_index": 21,
+    "original_frames": [
+      "00021.jpg",
+      "00022.jpg",
+      "00023.jpg",
+      "00024.jpg",
+      "00025.jpg",
+      "00026.jpg",
+      "00027.jpg",
+      "00028.jpg"
+    ],
+    "offset": {
+      "left": 286,
+      "right": 88,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/kite-surf/00000.jpg",
+        "original_frame": "00021.jpg",
+        "sha256": "809555c03663bfafa2bb1749e125411d605490d6f5a1327565109f5a4639f56b"
+      },
+      {
+        "file": "data/kite-surf/00001.jpg",
+        "original_frame": "00022.jpg",
+        "sha256": "b5e28e455b143707643d08d97da18ed39a78893bb3beb4892e13398b9ed89b0c"
+      },
+      {
+        "file": "data/kite-surf/00002.jpg",
+        "original_frame": "00023.jpg",
+        "sha256": "4fd3146fab207cb7ed9a68de5a061a62f661f3444fab1f5b40693e3e4dabe145"
+      },
+      {
+        "file": "data/kite-surf/00003.jpg",
+        "original_frame": "00024.jpg",
+        "sha256": "54fd58dcf56ce92826ffe0cc7fdc74f3bafad340c234df4a007f6e5e2d4ee490"
+      },
+      {
+        "file": "data/kite-surf/00004.jpg",
+        "original_frame": "00025.jpg",
+        "sha256": "49dbfaf18be12b73afa8af80c1f8016e084aefbe06ff82ff2d1552ec4d567c36"
+      },
+      {
+        "file": "data/kite-surf/00005.jpg",
+        "original_frame": "00026.jpg",
+        "sha256": "e9681638d8f328419c37dbbd59209113a8c49f4ad3d6c15fa59bc7f1b1524e37"
+      },
+      {
+        "file": "data/kite-surf/00006.jpg",
+        "original_frame": "00027.jpg",
+        "sha256": "eb7168b5e18f251ce3ec31e645fdda3549073a84c4a196055990a897eca617a3"
+      },
+      {
+        "file": "data/kite-surf/00007.jpg",
+        "original_frame": "00028.jpg",
+        "sha256": "e8427dc93e7c109826c87fcbb4953460aa003d6c8bc73111f2d04451d4a84a64"
+      }
+    ]
+  },
+  {
+    "task_id": "055_background_libby",
+    "category": "background",
+    "sequence": "libby",
+    "davis_split": "val",
+    "source_prompt": "a dog running beside a fence in a green garden",
+    "target_prompt": "a dog running beside a fence in an autumn garden",
+    "edit_zh": "绿色花园变秋日花园",
+    "source_focus": "garden",
+    "target_focus": "garden",
+    "config": "config/background/055_background_libby.yaml",
+    "source_total_frames": 49,
+    "start_index": 20,
+    "original_frames": [
+      "00020.jpg",
+      "00021.jpg",
+      "00022.jpg",
+      "00023.jpg",
+      "00024.jpg",
+      "00025.jpg",
+      "00026.jpg",
+      "00027.jpg"
+    ],
+    "offset": {
+      "left": 190,
+      "right": 184,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/libby/00000.jpg",
+        "original_frame": "00020.jpg",
+        "sha256": "fd0352474afd043fa74fe79e8d1e72459b205efe1d5a48ee0517da1fa856dc30"
+      },
+      {
+        "file": "data/libby/00001.jpg",
+        "original_frame": "00021.jpg",
+        "sha256": "1e4bd8bb095948c9c9629c15487b4166eb44431d7d7a9e0fdcef5a53f876dbca"
+      },
+      {
+        "file": "data/libby/00002.jpg",
+        "original_frame": "00022.jpg",
+        "sha256": "8c06a52bf688a5a873cac7bdea730ca1fe204fca102b398357a63b590b1001a5"
+      },
+      {
+        "file": "data/libby/00003.jpg",
+        "original_frame": "00023.jpg",
+        "sha256": "0376c94ffb9575a639ee2b25b5842c4de1d6d7384266803ed6e750cc848b890e"
+      },
+      {
+        "file": "data/libby/00004.jpg",
+        "original_frame": "00024.jpg",
+        "sha256": "1d340595be7e4a2f226624f86f1af62c0ecfaab5f833564b54121a2c2c19c3b7"
+      },
+      {
+        "file": "data/libby/00005.jpg",
+        "original_frame": "00025.jpg",
+        "sha256": "a99c0b9c6f566b8fdab7c8960d6fcb1dfc2f3cff30d25f915c256ab672d8220c"
+      },
+      {
+        "file": "data/libby/00006.jpg",
+        "original_frame": "00026.jpg",
+        "sha256": "47eae7b0c1df5273027bc924f79a1cdb691d62247b90c7f01d9dfe37f6ea31d2"
+      },
+      {
+        "file": "data/libby/00007.jpg",
+        "original_frame": "00027.jpg",
+        "sha256": "4fd20b30ddd2421806a829aa9787608e7ce1b5d7366cf0e3ba211789a06592a5"
+      }
+    ]
+  },
+  {
+    "task_id": "056_background_parkour",
+    "category": "background",
+    "sequence": "parkour",
+    "davis_split": "val",
+    "source_prompt": "a man performing parkour on a walkway beside apartment buildings",
+    "target_prompt": "a man performing parkour on a walkway beside stone castles",
+    "edit_zh": "公寓建筑变石头城堡",
+    "source_focus": "buildings",
+    "target_focus": "castles",
+    "config": "config/background/056_background_parkour.yaml",
+    "source_total_frames": 100,
+    "start_index": 46,
+    "original_frames": [
+      "00046.jpg",
+      "00047.jpg",
+      "00048.jpg",
+      "00049.jpg",
+      "00050.jpg",
+      "00051.jpg",
+      "00052.jpg",
+      "00053.jpg"
+    ],
+    "offset": {
+      "left": 262,
+      "right": 112,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/parkour/00000.jpg",
+        "original_frame": "00046.jpg",
+        "sha256": "88ce175e9811d107cc4963ccdc01b69fdddcfac5f5b931c0640b0a38bfdd2d8b"
+      },
+      {
+        "file": "data/parkour/00001.jpg",
+        "original_frame": "00047.jpg",
+        "sha256": "240e17b7b006fa08909a3ffa9eac8ad1f2911830eb2cf897aca7bac9def91274"
+      },
+      {
+        "file": "data/parkour/00002.jpg",
+        "original_frame": "00048.jpg",
+        "sha256": "8df8e0746a76e379cf7e840e20712e492d041ea72ba18458ac34ed233929f8ee"
+      },
+      {
+        "file": "data/parkour/00003.jpg",
+        "original_frame": "00049.jpg",
+        "sha256": "71f3b230c67950443cb720487a8a85493af562e5eb550a6ce50b67c5465bc917"
+      },
+      {
+        "file": "data/parkour/00004.jpg",
+        "original_frame": "00050.jpg",
+        "sha256": "1bb34d253bc0fffa49b21846b68263428f9c28a9784f448dd382f9a941f0749d"
+      },
+      {
+        "file": "data/parkour/00005.jpg",
+        "original_frame": "00051.jpg",
+        "sha256": "fabdcd5056d50bb6f3e30558a675fa09d2406cc70e83e9f645c2d59450486efe"
+      },
+      {
+        "file": "data/parkour/00006.jpg",
+        "original_frame": "00052.jpg",
+        "sha256": "07f5fcb48bf9732ca08ec72ca973bd01257d21ef7528b7686d4eec037e28333a"
+      },
+      {
+        "file": "data/parkour/00007.jpg",
+        "original_frame": "00053.jpg",
+        "sha256": "f0a419a9d803994411440c891e7faab7fc869bdac102cc85309641423090b903"
+      }
+    ]
+  },
+  {
+    "task_id": "057_background_scooter-black",
+    "category": "background",
+    "sequence": "scooter-black",
+    "davis_split": "val",
+    "source_prompt": "a person riding a black scooter along a street with city buildings in the background",
+    "target_prompt": "a person riding a black scooter along a street with snowy mountains in the background",
+    "edit_zh": "城市建筑背景变雪山",
+    "source_focus": "buildings",
+    "target_focus": "mountains",
+    "config": "config/background/057_background_scooter-black.yaml",
+    "source_total_frames": 43,
+    "start_index": 17,
+    "original_frames": [
+      "00017.jpg",
+      "00018.jpg",
+      "00019.jpg",
+      "00020.jpg",
+      "00021.jpg",
+      "00022.jpg",
+      "00023.jpg",
+      "00024.jpg"
+    ],
+    "offset": {
+      "left": 290,
+      "right": 84,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/scooter-black/00000.jpg",
+        "original_frame": "00017.jpg",
+        "sha256": "fa3b1146a3c4d874bece86faff470d1f5b69c32fdd263fd40dd356bb16c97f23"
+      },
+      {
+        "file": "data/scooter-black/00001.jpg",
+        "original_frame": "00018.jpg",
+        "sha256": "cfcd559c8a39d948411a271a2986aaf7f0dd7e6bf2d728999ddd0bf118dcdee1"
+      },
+      {
+        "file": "data/scooter-black/00002.jpg",
+        "original_frame": "00019.jpg",
+        "sha256": "a735d0b72c447e16038e24c924e2ec23aea076f3479efbdb578b2fc372fac7f5"
+      },
+      {
+        "file": "data/scooter-black/00003.jpg",
+        "original_frame": "00020.jpg",
+        "sha256": "2c1cfcd6c923b3eac638aa3d1a979a9c6d514eab138144dfce997d8ef1336cdd"
+      },
+      {
+        "file": "data/scooter-black/00004.jpg",
+        "original_frame": "00021.jpg",
+        "sha256": "b280b6e3458fc0651af975721baae5062fc24bf85f63b0ca54916f7b7b985dd7"
+      },
+      {
+        "file": "data/scooter-black/00005.jpg",
+        "original_frame": "00022.jpg",
+        "sha256": "01b42fbe48da1c9b83b71fd283244b2b34b0b9e6cdd0ce0c82b495c65617692f"
+      },
+      {
+        "file": "data/scooter-black/00006.jpg",
+        "original_frame": "00023.jpg",
+        "sha256": "20e72cef0a667e330f59a5f96c298873715b30d58be2c64765f3cb50c44e64e8"
+      },
+      {
+        "file": "data/scooter-black/00007.jpg",
+        "original_frame": "00024.jpg",
+        "sha256": "534a913527d12d3ebddd98fbec4b7cf0e8ac17687f0b2a1b7e4496fd0ee2fff7"
+      }
+    ]
+  },
+  {
+    "task_id": "058_background_walking",
+    "category": "background",
+    "sequence": "walking",
+    "davis_split": "train",
+    "source_prompt": "a man walking outdoors with a city street in the background",
+    "target_prompt": "a man walking outdoors with a bamboo forest in the background",
+    "edit_zh": "城市街景变竹林",
+    "source_focus": "street",
+    "target_focus": "forest",
+    "config": "config/background/058_background_walking.yaml",
+    "source_total_frames": 72,
+    "start_index": 32,
+    "original_frames": [
+      "00032.jpg",
+      "00033.jpg",
+      "00034.jpg",
+      "00035.jpg",
+      "00036.jpg",
+      "00037.jpg",
+      "00038.jpg",
+      "00039.jpg"
+    ],
+    "offset": {
+      "left": 187,
+      "right": 187,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/walking/00000.jpg",
+        "original_frame": "00032.jpg",
+        "sha256": "e2c42b679029f8f570d381c724bb884c586aacc80fcd3416fa5fdfc122b1c12e"
+      },
+      {
+        "file": "data/walking/00001.jpg",
+        "original_frame": "00033.jpg",
+        "sha256": "69b2d9cf8f585458838213bdd4a0db3489199690e5a934b25dd5c17ca462e6ab"
+      },
+      {
+        "file": "data/walking/00002.jpg",
+        "original_frame": "00034.jpg",
+        "sha256": "7cc99684e2fb5fa6f6be912abb16591c6c8512b6e83fc27f680b6511e87454ec"
+      },
+      {
+        "file": "data/walking/00003.jpg",
+        "original_frame": "00035.jpg",
+        "sha256": "f63b5e806146e18308c18c3812974cbcbb39427d9af8892a32afad41e12a1aba"
+      },
+      {
+        "file": "data/walking/00004.jpg",
+        "original_frame": "00036.jpg",
+        "sha256": "8c4a387e34afae0e6ea87d0b4435766fe11c03e6f8a3eee7e11f8a28e5abbcba"
+      },
+      {
+        "file": "data/walking/00005.jpg",
+        "original_frame": "00037.jpg",
+        "sha256": "63b46638899a40db35e55ee4713267c17bcf4360c1f664dbc68b074a9f944d2c"
+      },
+      {
+        "file": "data/walking/00006.jpg",
+        "original_frame": "00038.jpg",
+        "sha256": "22e8bcdf52928a774df907d9d019673eab939e9d6943716c32649320a1aceba7"
+      },
+      {
+        "file": "data/walking/00007.jpg",
+        "original_frame": "00039.jpg",
+        "sha256": "5d0e68a4c40de4b33aecde9f57340b0b286cb28b2113fd776c71d7f52ddb74f6"
+      }
+    ]
+  },
+  {
+    "task_id": "059_background_car-shadow",
+    "category": "background",
+    "sequence": "car-shadow",
+    "davis_split": "val",
+    "source_prompt": "a silver car driving on a road beside city buildings",
+    "target_prompt": "a silver car driving on a road beside autumn trees",
+    "edit_zh": "城市建筑变秋日树木",
+    "source_focus": "buildings",
+    "target_focus": "trees",
+    "config": "config/background/059_background_car-shadow.yaml",
+    "source_total_frames": 40,
+    "start_index": 16,
+    "original_frames": [
+      "00016.jpg",
+      "00017.jpg",
+      "00018.jpg",
+      "00019.jpg",
+      "00020.jpg",
+      "00021.jpg",
+      "00022.jpg",
+      "00023.jpg"
+    ],
+    "offset": {
+      "left": 152,
+      "right": 222,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/car-shadow/00000.jpg",
+        "original_frame": "00016.jpg",
+        "sha256": "4abbc4524ace95b106864bef59c1080e0cd47347fde80430bba6b4d8c3f03a7b"
+      },
+      {
+        "file": "data/car-shadow/00001.jpg",
+        "original_frame": "00017.jpg",
+        "sha256": "f2bd5d59e57a4218e3ea8a36e795cf37c1187fe73e3e6f5060ac79ed60c0c7ef"
+      },
+      {
+        "file": "data/car-shadow/00002.jpg",
+        "original_frame": "00018.jpg",
+        "sha256": "d86f24637a991e84bb13c57a6935ce856ca3f78bda632315f89f9c64fa43fec7"
+      },
+      {
+        "file": "data/car-shadow/00003.jpg",
+        "original_frame": "00019.jpg",
+        "sha256": "b9f7357e30704db4a91b629c70c21a92cee841165e29472771f0b569e9a18baa"
+      },
+      {
+        "file": "data/car-shadow/00004.jpg",
+        "original_frame": "00020.jpg",
+        "sha256": "a7ece09dfd002b670feed60b9ab2076c8bad1cd3418e7360246c982457cd1dac"
+      },
+      {
+        "file": "data/car-shadow/00005.jpg",
+        "original_frame": "00021.jpg",
+        "sha256": "03532964b92725ecff84ad17842079a366565b123a2efa0380227f2faf399dc0"
+      },
+      {
+        "file": "data/car-shadow/00006.jpg",
+        "original_frame": "00022.jpg",
+        "sha256": "921fe1767da450d9380f71bbe0b63bdf9beec57649919ded8a1cfbca2bc7dc9d"
+      },
+      {
+        "file": "data/car-shadow/00007.jpg",
+        "original_frame": "00023.jpg",
+        "sha256": "10e3d5c38422f246f55e5b3fe1d398b15b37ed58519e6392d3e8f78ded32abb5"
+      }
+    ]
+  },
+  {
+    "task_id": "060_background_dance-twirl",
+    "category": "background",
+    "sequence": "dance-twirl",
+    "davis_split": "val",
+    "source_prompt": "a woman dancing on a street in front of a crowd",
+    "target_prompt": "a woman dancing on a street in front of a castle",
+    "edit_zh": "人群背景变城堡",
+    "source_focus": "crowd",
+    "target_focus": "castle",
+    "config": "config/background/060_background_dance-twirl.yaml",
+    "source_total_frames": 90,
+    "start_index": 41,
+    "original_frames": [
+      "00041.jpg",
+      "00042.jpg",
+      "00043.jpg",
+      "00044.jpg",
+      "00045.jpg",
+      "00046.jpg",
+      "00047.jpg",
+      "00048.jpg"
+    ],
+    "offset": {
+      "left": 219,
+      "right": 155,
+      "top": 0,
+      "bottom": 0
+    },
+    "frames": [
+      {
+        "file": "data/dance-twirl/00000.jpg",
+        "original_frame": "00041.jpg",
+        "sha256": "906092acc99ed81a7d4e373e3f007af2cd088a6a0a328b5d77377a04740b1b8a"
+      },
+      {
+        "file": "data/dance-twirl/00001.jpg",
+        "original_frame": "00042.jpg",
+        "sha256": "934b7012f539df9edd5955fe5579d4b6cf424540e5905bcd0696322d729a2bb4"
+      },
+      {
+        "file": "data/dance-twirl/00002.jpg",
+        "original_frame": "00043.jpg",
+        "sha256": "11798c10e96353c4409e37ca8e6f5779d577fe57ae7b10cdc5e2290802d4eb2f"
+      },
+      {
+        "file": "data/dance-twirl/00003.jpg",
+        "original_frame": "00044.jpg",
+        "sha256": "ff96cbbf0f55ec9e4a7714df669ed9b44f4aebc62828630da231eb004b60c50c"
+      },
+      {
+        "file": "data/dance-twirl/00004.jpg",
+        "original_frame": "00045.jpg",
+        "sha256": "c3e11a6f6006f4383f1e2bcfbe724f9d977259a8beaa1870be98419878107ffe"
+      },
+      {
+        "file": "data/dance-twirl/00005.jpg",
+        "original_frame": "00046.jpg",
+        "sha256": "f1d2ef205fd8704b4fd01c2c4e51101cc393e01f9772d245258a57268001e157"
+      },
+      {
+        "file": "data/dance-twirl/00006.jpg",
+        "original_frame": "00047.jpg",
+        "sha256": "0be010bd984c2439e1dec0709f975618f9835f4eaede91dd403957bf8194a2b5"
+      },
+      {
+        "file": "data/dance-twirl/00007.jpg",
+        "original_frame": "00048.jpg",
+        "sha256": "d97352ea2a151cc7db9195157fb521601f5f6400567f72b8f0b3275c2ecf9bc9"
+      }
+    ]
+  }
+]
