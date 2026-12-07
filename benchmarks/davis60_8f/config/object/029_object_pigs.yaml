@@ -1,0 +1,55 @@
+# Custom DAVIS60 editing task; FateZero-compatible, not an official FateZero evaluation item.
+pretrained_model_path: ./ckpt/stable-diffusion-v1-4
+disk_store: true
+dataset_config:
+  path: data/davis60_8f/pigs
+  prompt: pigs walking on dirt in an enclosure
+  start_sample_frame: 0
+  n_sample_frame: 8
+  sampling_rate: 1
+  stride: 80
+  image_size: 512
+  crop: center
+  offset:
+    left: 140
+    right: 234
+    top: 0
+    bottom: 0
+editing_config:
+  use_invertion_latents: true
+  use_inversion_attention: true
+  guidance_scale: 7.5
+  editing_prompts:
+  - pigs walking on dirt in an enclosure
+  - sheep walking on dirt in an enclosure
+  p2p_config:
+    0:
+      is_replace_controller: false
+      cross_replace_steps:
+        default_: 0.8
+      self_replace_steps: 0.9
+    1:
+      is_replace_controller: true
+      cross_replace_steps:
+        default_: 0.5
+      self_replace_steps: 0.5
+      blend_words:
+      - - pigs
+      - - sheep
+      blend_self_attention: true
+      blend_th:
+      - 0.3
+      - 0.3
+  clip_length: 8
+  sample_seeds:
+  - 0
+  num_inference_steps: 50
+  prompt2prompt_edit: true
+model_config:
+  lora: 160
+  SparseCausalAttention_index:
+  - mid
+  least_sc_channel: 640
+test_pipeline_config:
+  target: video_diffusion.pipelines.p2p_ddim_spatial_temporal.P2pDDIMSpatioTemporalPipeline
+seed: 0
